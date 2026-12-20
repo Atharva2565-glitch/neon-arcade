@@ -73,14 +73,24 @@
     { id: 'flappy', title: 'Flappy', icon: '🐦', cat: 'Reflex', desc: 'One button, endless pipes. Tap to flap through the gaps.', controls: 'Click / Space / tap', bestMode: 'max', bestLabel: 'Best score' },
     { id: 'memory', title: 'Memory Match', icon: '🃏', cat: 'Puzzle', desc: 'Flip the cards and match all 8 pairs in as few moves as you can.', controls: 'Click / tap cards', bestMode: 'min', bestLabel: 'Fewest moves' },
     { id: 'g2048', title: '2048', icon: '🔢', cat: 'Puzzle', desc: 'Slide and merge tiles to build the legendary 2048 tile.', controls: 'Arrow keys / WASD / swipe', bestMode: 'max', bestLabel: 'Best score' },
-    { id: 'tetris', title: 'Tetris', icon: '🧩', cat: 'Puzzle', desc: 'The falling-blocks legend. Clear lines, stack smart, chase the high score.', controls: '←→ move · ↑ rotate · ↓ soft drop · Space hard drop', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'invaders', title: 'Space Invaders', icon: '👾', cat: 'Arcade', desc: 'Defend Earth from the descending swarm. Waves get faster every round.', controls: '←→ / mouse move · Space / click to fire', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'minesweeper', title: 'Minesweeper', icon: '💣', cat: 'Puzzle', desc: '9×9 field, 10 mines. Left-click to reveal, right-click to flag. Beat the clock.', controls: 'Click reveal · Right-click flag', bestMode: 'min', bestLabel: 'Fastest (s)', isNew: true },
-    { id: 'tictactoe', title: 'Tic-Tac-Toe', icon: '❌', cat: 'Versus AI', desc: 'You are X. The AI plays near-perfect minimax — draws are victories here.', controls: 'Click a square', bestMode: 'max', bestLabel: 'Most wins', isNew: true },
-    { id: 'hangman', title: 'Hangman', icon: '🔤', cat: 'Word', desc: 'Guess the tech word letter by letter before the gallows finishes.', controls: 'Click letter tiles', bestMode: 'max', bestLabel: 'Most wins', isNew: true },
-    { id: 'simon', title: 'Simon', icon: '🔴', cat: 'Reflex', desc: 'Watch the sequence, repeat it back. Every round adds one more light.', controls: 'Click the pads', bestMode: 'max', bestLabel: 'Best level', isNew: true },
-    { id: 'aim', title: 'Aim Trainer', icon: '🎯', cat: 'Reflex', desc: '30 seconds, targets pop everywhere. Smaller target, bigger points.', controls: 'Mouse / tap targets', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'reaction', title: 'Reaction Time', icon: '⚡', cat: 'Reflex', desc: 'Wait for green… then tap as fast as humanly possible. Milliseconds matter.', controls: 'Click when it turns green', bestMode: 'min', bestLabel: 'Fastest (ms)', isNew: true }
+    { id: 'tetris', title: 'Tetris', icon: '🧩', cat: 'Puzzle', desc: 'The falling-blocks legend. Clear lines, stack smart, chase the high score.', controls: '←→ move · ↑ rotate · ↓ soft drop · Space hard drop', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'invaders', title: 'Space Invaders', icon: '👾', cat: 'Arcade', desc: 'Defend Earth from the descending swarm. Waves get faster every round.', controls: '←→ / mouse move · Space / click to fire', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'minesweeper', title: 'Minesweeper', icon: '💣', cat: 'Puzzle', desc: '9×9 field, 10 mines. Left-click to reveal, right-click to flag. Beat the clock.', controls: 'Click reveal · Right-click flag', bestMode: 'min', bestLabel: 'Fastest (s)',  },
+    { id: 'tictactoe', title: 'Tic-Tac-Toe', icon: '❌', cat: 'Versus AI', desc: 'You are X. The AI plays near-perfect minimax — draws are victories here.', controls: 'Click a square', bestMode: 'max', bestLabel: 'Most wins',  },
+    { id: 'hangman', title: 'Hangman', icon: '🔤', cat: 'Word', desc: 'Guess the tech word letter by letter before the gallows finishes.', controls: 'Click letter tiles', bestMode: 'max', bestLabel: 'Most wins',  },
+    { id: 'simon', title: 'Simon', icon: '🔴', cat: 'Reflex', desc: 'Watch the sequence, repeat it back. Every round adds one more light.', controls: 'Click the pads', bestMode: 'max', bestLabel: 'Best level',  },
+    { id: 'aim', title: 'Aim Trainer', icon: '🎯', cat: 'Reflex', desc: '30 seconds, targets pop everywhere. Smaller target, bigger points.', controls: 'Mouse / tap targets', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'reaction', title: 'Reaction Time', icon: '⚡', cat: 'Reflex', desc: 'Wait for green… then tap as fast as humanly possible. Milliseconds matter.', controls: 'Click when it turns green', bestMode: 'min', bestLabel: 'Fastest (ms)',  },
+    { id: 'fruit', title: 'Fruit Ninja', icon: '🍉', cat: 'Arcade', desc: 'Slice flying fruit with your cursor — but never touch the bombs.', controls: 'Drag / swipe to slice', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'dash', title: 'Neon Dash', icon: '🟦', cat: 'Reflex', desc: 'One-button auto-runner. Jump the spikes, time it right, survive the speed-up.', controls: 'Click / Space / ↑ to jump', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'cannon', title: 'Cannon Strike', icon: '🎯', cat: 'Arcade', desc: 'Aim high, mind the arc, smash the towers with 10 shells. Five points for style… well, fifty.', controls: '↑↓ angle · ←→ power · Space fire', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'stack', title: 'Stack Tower', icon: '🏗️', cat: 'Arcade', desc: 'Drop the sliding block dead-center or watch the overhang fall away.', controls: 'Click / Space to drop', bestMode: 'max', bestLabel: 'Best height', isNew: true },
+    { id: 'highway', title: 'Highway Dodge', icon: '🏎️', cat: 'Arcade', desc: 'Weave through traffic at speed. Near misses pay, crashes cost lives.', controls: '←→ / A D steer · Space nitro', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'wordle', title: 'Wordle', icon: '🟩', cat: 'Word', desc: 'Guess the 5-letter word in 6 tries. Green right, yellow close, grey gone.', controls: 'Type letters · Enter · on-screen keys too', bestMode: 'max', bestLabel: 'Most wins', isNew: true },
+    { id: 'sudoku', title: 'Sudoku', icon: '🔢', cat: 'Puzzle', desc: 'Classic 9×9 with a number pad. Wrong entries count as mistakes — beat the clock.', controls: 'Tap a cell, then a number', bestMode: 'min', bestLabel: 'Fastest (s)', isNew: true },
+    { id: 'whack', title: 'Whack-a-Mole', icon: '🔨', cat: 'Reflex', desc: 'Moles pop, you bop. 30 seconds — streaks add bonus points.', controls: 'Click / tap the mole', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'stroop', title: 'Color Clash', icon: '🎨', cat: 'Reflex', desc: 'The word says RED but the ink is BLUE. Click the ink color, not the word!', controls: 'Click the correct ink color', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'brainquiz', title: 'Brain Quiz', icon: '🧠', cat: 'Puzzle', desc: '10 rapid-fire questions — maths and general knowledge against the clock.', controls: 'Click an answer', bestMode: 'max', bestLabel: 'Best score', isNew: true }
   ];
   function metaOf(id) {
     for (var i = 0; i < GAMES.length; i++) if (GAMES[i].id === id) return GAMES[i];
@@ -203,7 +213,7 @@
     currentScore = 0;
     setScore(0);
     $('hudBest').textContent = fmtBest(meta);
-    var isDom = ['memory', 'g2048', 'minesweeper', 'tictactoe', 'hangman', 'simon', 'reaction'].indexOf(meta.id) >= 0;
+    var isDom = ['memory', 'g2048', 'minesweeper', 'tictactoe', 'hangman', 'simon', 'reaction', 'wordle', 'sudoku', 'whack', 'stroop', 'brainquiz'].indexOf(meta.id) >= 0;
     cv.hidden = isDom;
     $('domStage').hidden = !isDom;
     $('touchPad').hidden = meta.id !== 'snake';
@@ -1671,6 +1681,1065 @@
       api.setScore(0);
       armRound();
     }
+    reset();
+  };
+
+  /* ---- Fruit Ninja ---- */
+  STARTERS.fruit = function (api) {
+    var fruits, halves, trail, slicing, spawnT, score, lives, over, lastSliceAt, combo;
+    var FCOLORS = ['#f87171', '#fb923c', '#facc15', '#4ade80', '#a78bfa'];
+    function spawnFruit() {
+      var bomb = Math.random() < 0.16;
+      fruits.push({
+        x: 50 + Math.random() * (W - 100), y: H + 20,
+        vx: (Math.random() - 0.5) * 2.2, vy: -(10.5 + Math.random() * 3),
+        r: bomb ? 17 : 20 + Math.random() * 8,
+        bomb: bomb, rot: Math.random() * 6, vr: (Math.random() - 0.5) * 0.08,
+        color: FCOLORS[Math.floor(Math.random() * FCOLORS.length)]
+      });
+    }
+    function reset() {
+      fruits = []; halves = []; trail = [];
+      slicing = false; spawnT = 0; score = 0; lives = 3; over = false;
+      lastSliceAt = 0; combo = 0;
+      api.setScore(0);
+      api.msg('Drag through fruit to slice it. Bombs cost a life — as does letting fruit drop.');
+      api.sess.data = { fruits: 0, lives: lives };
+    }
+    function segDist(px, py, x1, y1, x2, y2) {
+      var dx = x2 - x1, dy = y2 - y1;
+      var len2 = dx * dx + dy * dy || 1;
+      var t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / len2));
+      var cx = x1 + t * dx, cy = y1 + t * dy;
+      return Math.hypot(px - cx, py - cy);
+    }
+    function sliceFruit(f) {
+      var now = performance.now();
+      if (now - lastSliceAt < 140) combo++; else combo = 1;
+      lastSliceAt = now;
+      var pts = 10 + (combo >= 3 ? 15 : 0);
+      score += pts;
+      api.setScore(score);
+      api.beep(900, 0.06, 'sine');
+      halves.push({ x: f.x, y: f.y, vx: f.vx - 1.6, vy: f.vy * 0.5, rot: f.rot, vr: f.vr * 2, r: f.r, color: f.color, side: 1, t: 0 });
+      halves.push({ x: f.x, y: f.y, vx: f.vx + 1.6, vy: f.vy * 0.5, rot: f.rot + 0.8, vr: -f.vr * 2, r: f.r, color: f.color, side: -1, t: 0 });
+      api.msg('Sliced! +' + pts + (combo >= 3 ? ' · combo ×' + combo : '') + ' · Score ' + score);
+    }
+    function hitBomb() {
+      lives--;
+      api.beep(140, 0.22, 'sawtooth');
+      combo = 0;
+      if (lives <= 0) endGame('Boom! That was the last life — score ' + score + '.');
+      else api.msg('Bomb! Lives left: ' + lives + '.');
+    }
+    function endGame(msg) {
+      over = true;
+      api.over(msg, score);
+    }
+    cv.addEventListener('pointerdown', function (e) {
+      slicing = true;
+      trail = [canvasPos(e)];
+    }, { signal: api.signal });
+    window.addEventListener('pointerup', function () { slicing = false; trail = []; }, { signal: api.signal });
+    cv.addEventListener('pointermove', function (e) {
+      if (!slicing || over) return;
+      var p = canvasPos(e);
+      var prev = trail[trail.length - 1];
+      if (prev) {
+        for (var i = fruits.length - 1; i >= 0; i--) {
+          var f = fruits[i];
+          if (segDist(f.x, f.y, prev[0], prev[1], p[0], p[1]) < f.r + 5) {
+            fruits.splice(i, 1);
+            if (f.bomb) hitBomb(); else sliceFruit(f);
+            if (over) break;
+          }
+        }
+      }
+      trail.push(p);
+      if (trail.length > 14) trail.shift();
+      api.sess.data = { fruits: fruits.length, lives: lives, score: score };
+    }, { signal: api.signal });
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = Math.min(2.4, dt / 16.7);
+      spawnT += dt;
+      if (spawnT > 760) { spawnT = 0; spawnFruit(); if (Math.random() < 0.4) spawnFruit(); }
+      fruits = fruits.filter(function (fr) {
+        fr.x += fr.vx * f; fr.y += fr.vy * f; fr.vy += 0.22 * f; fr.rot += fr.vr * f;
+        if (fr.y > H + 30) {
+          if (!fr.bomb) {
+            lives--;
+            combo = 0;
+            if (lives <= 0) { endGame('Too much fruit dropped — score ' + score + '.'); return false; }
+            api.msg('Splatted on the floor! Lives left: ' + lives + '.');
+          }
+          return false;
+        }
+        return true;
+      });
+      halves = halves.filter(function (h) {
+        h.x += h.vx * f; h.y += h.vy * f; h.vy += 0.22 * f; h.rot += h.vr * f; h.t += f;
+        return h.y < H + 40 && h.t < 90;
+      });
+      api.sess.data = { fruits: fruits.length, lives: lives, score: score };
+    };
+    api.sess.draw = function () {
+      ctx.fillStyle = '#241207'; ctx.fillRect(0, 0, W, H);
+      var g = ctx.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, '#3b1d0a'); g.addColorStop(1, '#160b04');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = '#78350f'; ctx.fillRect(0, H - 26, W, 26);
+      fruits.forEach(function (fr) {
+        ctx.save(); ctx.translate(fr.x, fr.y); ctx.rotate(fr.rot);
+        if (fr.bomb) {
+          ctx.fillStyle = '#1f2937';
+          ctx.beginPath(); ctx.arc(0, 0, fr.r, 0, Math.PI * 2); ctx.fill();
+          ctx.font = fr.r + 'px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillText('💣', 0, 1);
+        } else {
+          ctx.fillStyle = fr.color;
+          ctx.beginPath(); ctx.arc(0, 0, fr.r, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = 'rgba(255,255,255,0.35)';
+          ctx.beginPath(); ctx.arc(-fr.r * 0.35, -fr.r * 0.35, fr.r * 0.28, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = '#16a34a';
+          ctx.fillRect(-2, -fr.r - 6, 4, 8);
+        }
+        ctx.restore();
+      });
+      halves.forEach(function (h) {
+        ctx.save(); ctx.translate(h.x, h.y); ctx.rotate(h.rot);
+        ctx.globalAlpha = Math.max(0, 1 - h.t / 90);
+        ctx.fillStyle = h.color;
+        ctx.beginPath();
+        ctx.arc(0, 0, h.r, h.side > 0 ? -Math.PI / 2 : Math.PI / 2, h.side > 0 ? Math.PI / 2 : Math.PI * 1.5);
+        ctx.closePath(); ctx.fill();
+        ctx.restore();
+      });
+      ctx.globalAlpha = 1;
+      if (trail.length > 1) {
+        ctx.beginPath();
+        trail.forEach(function (p, i) { if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); });
+        ctx.strokeStyle = 'rgba(125,211,252,0.85)'; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.stroke();
+      }
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('♥'.repeat(Math.max(0, lives)) + '  Score ' + score, 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Neon Dash ---- */
+  STARTERS.dash = function (api) {
+    var cubeY, vy, rot, obstacles, speed, score, over, distAcc, prevUp;
+    var GY = H - 64, CX = 110;
+    function reset() {
+      cubeY = GY - 34; vy = 0; rot = 0;
+      obstacles = []; speed = 3.4; score = 0; over = false; distAcc = 0; prevUp = false;
+      api.setScore(0);
+      api.msg('Click, tap, Space or ↑ to jump the spikes.');
+      api.sess.data = { y: Math.round(cubeY), score: 0 };
+    }
+    function jump() {
+      if (over) return;
+      if (cubeY >= GY - 34) { vy = -11.5; api.beep(700, 0.06, 'sine'); }
+    }
+    cv.addEventListener('pointerdown', jump, { signal: api.signal });
+    api.sess.onAction = jump;
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = Math.min(2.6, dt / 16.7);
+      var upNow = !!(keys.ArrowUp || keys.w);
+      if (upNow && !prevUp) jump();
+      prevUp = upNow;
+      vy += 0.62 * f;
+      cubeY += vy * f;
+      if (cubeY >= GY - 34) {
+        if (vy > 8) api.beep(340, 0.05);
+        cubeY = GY - 34; vy = 0; rot = 0;
+      } else {
+        rot += 0.11 * f;
+      }
+      speed = Math.min(8.5, speed + 0.0022 * f);
+      distAcc += speed * f;
+      if (distAcc > 150) {
+        distAcc = 0;
+        score += 10;
+        api.setScore(score);
+        api.beep(920, 0.04, 'sine');
+      }
+      obstacles = obstacles.filter(function (o) { return o.x > -50; });
+      obstacles.forEach(function (o) { o.x -= speed * f; });
+      var lastX = obstacles.length ? obstacles[obstacles.length - 1].x : -999;
+      if (W - lastX > 240 && Math.random() < 0.012 * f) {
+        var h = 34 + (Math.random() < 0.3 ? 18 : 0);
+        obstacles.push({ x: W + 30, h: h, w: 26 });
+      }
+      for (var i = 0; i < obstacles.length; i++) {
+        var o = obstacles[i];
+        var shrink = 7;
+        if (CX + 17 - shrink > o.x && CX - 17 + shrink < o.x + o.w && cubeY + 34 - shrink > GY - o.h) {
+          over = true;
+          api.beep(150, 0.25, 'sawtooth');
+          api.over('Crashed into the spikes — score ' + score + '.', score);
+          break;
+        }
+      }
+      api.sess.data = { y: Math.round(cubeY), score: score, speed: Math.round(speed * 10) / 10, rot: Math.round(rot * 10) / 10 };
+    };
+    api.sess.draw = function () {
+      ctx.fillStyle = '#050508'; ctx.fillRect(0, 0, W, H);
+      ctx.strokeStyle = 'rgba(56,189,248,0.14)';
+      for (var i = 0; i < 40; i++) ctx.fillRect((i * 173 + 60) % W, (i * 97) % 150, 2, 2);
+      ctx.strokeStyle = '#22d3ee'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(0, GY + 2); ctx.lineTo(W, GY + 2); ctx.stroke();
+      ctx.strokeStyle = 'rgba(34,211,238,0.25)'; ctx.lineWidth = 1.5;
+      for (var gx = 0; gx < W; gx += 44) {
+        var off = (gx + (performance.now() / 12 * speed)) % 44;
+        ctx.beginPath(); ctx.moveTo(gx + off - 22, GY + 2); ctx.lineTo(gx + off - 34, GY + 26); ctx.stroke();
+      }
+      obstacles.forEach(function (o) {
+        ctx.fillStyle = '#f43f5e';
+        ctx.beginPath();
+        ctx.moveTo(o.x, GY + 2); ctx.lineTo(o.x + o.w / 2, GY + 2 - o.h); ctx.lineTo(o.x + o.w, GY + 2);
+        ctx.closePath(); ctx.fill();
+      });
+      ctx.save();
+      ctx.translate(CX, cubeY + 17);
+      ctx.rotate(rot);
+      var pg = ctx.createLinearGradient(-17, -17, 17, 17);
+      pg.addColorStop(0, '#8b5cf6'); pg.addColorStop(1, '#22d3ee');
+      ctx.fillStyle = pg;
+      ctx.beginPath(); ctx.roundRect(-17, -17, 34, 34, 7); ctx.fill();
+      ctx.fillStyle = '#050508';
+      ctx.fillRect(2, -9, 6, 6);
+      ctx.restore();
+      ctx.fillStyle = 'rgba(255,255,255,0.75)'; ctx.font = '800 14px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('Speed ×' + (speed / 3.4).toFixed(1), 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Cannon Strike ---- */
+  STARTERS.cannon = function (api) {
+    var angle, power, proj, blocks, parts, shells, score, wave;
+    function buildWave() {
+      blocks = [];
+      var towers = 3;
+      for (var t = 0; t < towers; t++) {
+        var tx = 400 + t * 78 + Math.random() * 16;
+        var rows = 2 + Math.floor(Math.random() * 3) + Math.min(2, wave - 1);
+        for (var r = 0; r < rows; r++) {
+          blocks.push({ x: tx, y: H - 56 - (r + 1) * 30, w: 58, h: 30, hp: r === 0 ? 2 : 1 });
+        }
+      }
+    }
+    function reset() {
+      angle = 42; power = 62; proj = null; parts = [];
+      shells = 10; score = 0; wave = 1;
+      api.setScore(0);
+      buildWave();
+      api.msg('↑↓ angle · ←→ power · Space fires. 10 shells — make them count.');
+      syncData();
+    }
+    function syncData() {
+      api.sess.data = { angle: Math.round(angle), power: Math.round(power), shells: shells, projectile: !!proj, blocksLeft: blocks.filter(function (b) { return b.hp > 0; }).length };
+    }
+    function fire() {
+      if (proj || shells <= 0) return;
+      var rad = angle * Math.PI / 180;
+      var sp = power / 9;
+      proj = { x: 78, y: H - 66, vx: Math.cos(rad) * sp, vy: -Math.sin(rad) * sp };
+      shells--;
+      api.beep(180, 0.18, 'sawtooth');
+      syncData();
+    }
+    api.sess.onAction = fire;
+    cv.addEventListener('pointerdown', fire, { signal: api.signal });
+    api.sess.update = function (dt) {
+      var f = Math.min(2.6, dt / 16.7);
+      if (keys.ArrowUp) angle += 0.7 * f;
+      if (keys.ArrowDown) angle -= 0.7 * f;
+      if (keys.ArrowRight) power += 0.8 * f;
+      if (keys.ArrowLeft) power -= 0.8 * f;
+      angle = Math.max(5, Math.min(82, angle));
+      power = Math.max(20, Math.min(100, power));
+      parts = parts.filter(function (p) { p.x += p.vx * f; p.y += p.vy * f; p.vy += 0.16 * f; p.t += f; return p.t < 34 && p.y < H + 20; });
+      if (proj) {
+        proj.vy += 0.16 * f;
+        proj.x += proj.vx * f;
+        proj.y += proj.vy * f;
+        var boom = false;
+        for (var i = 0; i < blocks.length; i++) {
+          var b = blocks[i];
+          if (b.hp > 0 && proj.x > b.x - 8 && proj.x < b.x + b.w + 8 && proj.y > b.y - 8 && proj.y < b.y + b.h + 8) {
+            b.hp--;
+            boom = true;
+            for (var k = 0; k < 10; k++) parts.push({ x: proj.x, y: proj.y, vx: (Math.random() - 0.5) * 5, vy: (Math.random() - 0.5) * 5, t: 0 });
+            if (b.hp <= 0) { score += 100; api.setScore(score); api.msg('Tower block destroyed! +100 · Shells left ' + shells + '.'); }
+            else { score += 40; api.setScore(score); api.msg('Hit! The block cracked (+40).'); }
+            api.beep(240, 0.12, 'sawtooth');
+            break;
+          }
+        }
+        if (boom || proj.x > W + 20 || proj.y > H + 16) {
+          proj = null;
+          if (shells <= 0 && !blocks.some(function (b) { return b.hp > 0; })) { /* still finishing below */ }
+          if (!blocks.some(function (b) { return b.hp > 0; })) {
+            wave++;
+            score += 150;
+            api.setScore(score);
+            api.msg('Wave ' + (wave - 1) + ' demolished! +150 bonus. Wave ' + wave + ' rising…');
+            api.beep(880, 0.18, 'sine');
+            buildWave();
+          } else if (shells <= 0) {
+            api.over('Out of shells — you scored ' + score + '.', score);
+          }
+        }
+      }
+      syncData();
+    };
+    api.sess.draw = function () {
+      ctx.fillStyle = '#0b1026'; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = 'rgba(255,255,255,0.55)';
+      for (var i = 0; i < 36; i++) ctx.fillRect((i * 173) % W, (i * 89) % 170, 2, 2);
+      ctx.fillStyle = '#14532d'; ctx.fillRect(0, H - 34, W, 34);
+      if (!proj) {
+        var rad = angle * Math.PI / 180;
+        ctx.fillStyle = 'rgba(253,224,171,0.5)';
+        var px = 78, py = H - 66, vx = Math.cos(rad) * power / 9, vy = -Math.sin(rad) * power / 9;
+        for (var s2 = 1; s2 <= 42; s2++) {
+          var tt = s2 * 2.4;
+          var dx2 = px + vx * tt, dy2 = py + vy * tt + 0.08 * tt * tt;
+          if (dx2 > W || dy2 > H) break;
+          ctx.beginPath(); ctx.arc(dx2, dy2, 2.2, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+      blocks.forEach(function (b) {
+        if (b.hp <= 0) return;
+        ctx.fillStyle = b.hp === 2 ? '#b45309' : '#92400e';
+        ctx.beginPath(); ctx.roundRect(b.x, b.y, b.w, b.h, 4); ctx.fill();
+        ctx.strokeStyle = 'rgba(0,0,0,0.35)'; ctx.lineWidth = 1.5;
+        ctx.strokeRect(b.x + 3, b.y + 3, b.w - 6, b.h - 6);
+      });
+      ctx.fillStyle = '#374151';
+      ctx.beginPath(); ctx.roundRect(46, H - 58, 64, 24, 8); ctx.fill();
+      ctx.save(); ctx.translate(78, H - 52); ctx.rotate(-angle * Math.PI / 180);
+      ctx.fillStyle = '#6b7280'; ctx.fillRect(0, -7, 46, 14);
+      ctx.restore();
+      ctx.beginPath(); ctx.arc(68, H - 42, 15, 0, Math.PI * 2); ctx.fillStyle = '#1f2937'; ctx.fill();
+      parts.forEach(function (p) {
+        ctx.fillStyle = 'rgba(251,191,36,' + Math.max(0, 1 - p.t / 34) + ')';
+        ctx.beginPath(); ctx.arc(p.x, p.y, 3.4, 0, Math.PI * 2); ctx.fill();
+      });
+      if (proj) {
+        ctx.fillStyle = '#fde68a';
+        ctx.beginPath(); ctx.arc(proj.x, proj.y, 7, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('Angle ' + Math.round(angle) + '° · Power ' + Math.round(power) + ' · Shells ' + shells + ' · Wave ' + wave, 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Stack Tower ---- */
+  STARTERS.stack = function (api) {
+    var layers, cur, dirS, speed, over, debris;
+    var BASE_W = 220, BASE_X = W / 2 - BASE_W / 2;
+    function layerColor(i) { return 'hsl(' + ((i * 24 + 265) % 360) + ',75%,58%)'; }
+    function reset() {
+      layers = [{ x: BASE_X, w: BASE_W, y: H - 56 }];
+      debris = [];
+      speed = 2.2; over = false;
+      spawnMoving();
+      api.setScore(0);
+      api.msg('Click / Space to drop the block. Center it for a perfect +bonus height.');
+      syncData();
+    }
+    function spawnMoving() {
+      var top = layers[layers.length - 1];
+      cur = { x: 30, w: top.w, y: top.y - 30, dir: 1 };
+    }
+    function syncData() {
+      api.sess.data = { height: Math.max(0, layers.length - 1), movingX: cur ? Math.round(cur.x) : 0, blockW: cur ? Math.round(cur.w) : 0, over: over };
+    }
+    function drop() {
+      if (over || !cur) return;
+      var below = layers[layers.length - 1];
+      var left = Math.max(cur.x, below.x);
+      var right = Math.min(cur.x + cur.w, below.x + below.w);
+      var overlap = right - left;
+      if (overlap <= 4) {
+        debris.push({ x: cur.x, y: cur.y, w: cur.w, vy: 0, color: layerColor(layers.length) });
+        over = true;
+        cur = null;
+        api.beep(150, 0.3, 'sawtooth');
+        var h = layers.length - 1;
+        api.over('The block toppled off — height ' + h + '.', h);
+        syncData();
+        return;
+      }
+      var perfect = Math.abs(cur.x - below.x) < 7 && Math.abs(cur.w - below.w) < 7;
+      if (cur.x < below.x) debris.push({ x: cur.x, y: cur.y, w: below.x - cur.x, vy: 0, color: layerColor(layers.length) });
+      if (cur.x + cur.w > below.x + below.w) debris.push({ x: below.x + below.w, y: cur.y, w: (cur.x + cur.w) - (below.x + below.w), vy: 0, color: layerColor(layers.length) });
+      layers.push({ x: left, w: overlap, y: cur.y });
+      var height = layers.length - 1;
+      if (perfect) {
+        api.beep(990, 0.12, 'sine');
+        api.msg('Perfect drop! Height ' + height + '.');
+      } else {
+        api.beep(620, 0.07);
+        api.msg('Height ' + height + ' — block trimmed to ' + Math.round(overlap) + 'px.');
+      }
+      api.setScore(height);
+      speed = Math.min(7.5, speed + 0.22);
+      spawnMoving();
+      syncData();
+    }
+    cv.addEventListener('pointerdown', drop, { signal: api.signal });
+    api.sess.onAction = drop;
+    api.sess.update = function (dt) {
+      var f = Math.min(2.6, dt / 16.7);
+      debris = debris.filter(function (d) { d.vy += 0.35 * f; d.y += d.vy * f; return d.y < H + 60; });
+      if (over || !cur) return;
+      cur.x += cur.dir * speed * f;
+      if (cur.x < 16) { cur.x = 16; cur.dir = 1; }
+      if (cur.x + cur.w > W - 16) { cur.x = W - 16 - cur.w; cur.dir = -1; }
+      syncData();
+    };
+    api.sess.draw = function () {
+      ctx.fillStyle = '#0b1026'; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = 'rgba(255,255,255,0.5)';
+      for (var i = 0; i < 36; i++) ctx.fillRect((i * 173) % W, (i * 89) % 220, 2, 2);
+      ctx.fillStyle = '#1e293b'; ctx.fillRect(0, H - 26, W, 26);
+      layers.forEach(function (L, i) {
+        ctx.fillStyle = i === 0 ? '#475569' : layerColor(i);
+        ctx.beginPath(); ctx.roundRect(L.x, L.y, L.w, 26, 4); ctx.fill();
+      });
+      debris.forEach(function (d) {
+        ctx.fillStyle = d.color;
+        ctx.globalAlpha = 0.85;
+        ctx.fillRect(d.x, d.y, d.w, 26);
+        ctx.globalAlpha = 1;
+      });
+      if (cur && !over) {
+        ctx.fillStyle = layerColor(layers.length);
+        ctx.beginPath(); ctx.roundRect(cur.x, cur.y, cur.w, 26, 4); ctx.fill();
+        ctx.strokeStyle = 'rgba(255,255,255,0.5)'; ctx.setLineDash([4, 4]);
+        ctx.beginPath(); ctx.moveTo(cur.x, cur.y + 30); ctx.lineTo(cur.x + cur.w, cur.y + 30); ctx.stroke();
+        ctx.setLineDash([]);
+      }
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('Height ' + Math.max(0, layers.length - 1), 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Highway Dodge ---- */
+  STARTERS.highway = function (api) {
+    var playerX, enemies, lives, score, speed, nitroT, nitroCd, invuln, over, roadOff, spawnT;
+    var ROAD_L = 190, ROAD_R = 450, LANE_W = (ROAD_R - ROAD_L) / 3;
+    function reset() {
+      playerX = W / 2;
+      enemies = [];
+      lives = 3; score = 0; speed = 3.2; nitroT = 0; nitroCd = 0; invuln = 0; over = false;
+      roadOff = 0; spawnT = 0;
+      api.setScore(0);
+      api.msg('Steer with ←→ or A/D. Space = nitro boost. Passing cars scores points.');
+      syncData();
+    }
+    function syncData() {
+      api.sess.data = { playerX: Math.round(playerX), score: Math.floor(score), lives: lives, speed: Math.round(speed * 10) / 10, nitro: nitroT > 0 };
+    }
+    function boost() {
+      if (nitroCd > 0 || over) return;
+      nitroT = 75; nitroCd = 260;
+      api.beep(720, 0.12, 'sawtooth');
+      api.msg('Nitro! Speeding through…');
+    }
+    api.sess.onAction = boost;
+    cv.addEventListener('pointermove', function (e) {
+      var p = canvasPos(e);
+      playerX = Math.max(ROAD_L + 26, Math.min(ROAD_R - 26, p[0]));
+    }, { signal: api.signal });
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = Math.min(2.6, dt / 16.7);
+      if (keys.ArrowLeft || keys.a) playerX -= 4.4 * f;
+      if (keys.ArrowRight || keys.d) playerX += 4.4 * f;
+      playerX = Math.max(ROAD_L + 26, Math.min(ROAD_R - 26, playerX));
+      if (nitroCd > 0) nitroCd -= f;
+      if (nitroT > 0) nitroT -= f;
+      var sp = speed * (nitroT > 0 ? 1.7 : 1);
+      speed = Math.min(7.5, speed + 0.0016 * f);
+      score += sp * 0.045 * f * (nitroT > 0 ? 1.6 : 1);
+      api.setScore(Math.floor(score));
+      roadOff = (roadOff + sp * 2.4 * f) % 64;
+      spawnT += dt;
+      if (spawnT > Math.max(520, 980 - speed * 55)) {
+        spawnT = 0;
+        var lane = Math.floor(Math.random() * 3);
+        var cx = ROAD_L + LANE_W * lane + LANE_W / 2;
+        var clash = enemies.some(function (en) { return Math.abs(en.x - cx) < 46 && en.y < 90; });
+        if (!clash) enemies.push({ x: cx, y: -60, w: 44, h: 74, speed: 1.1 + Math.random() * 1.2, passed: false, color: ['#f87171', '#fbbf24', '#4ade80', '#a78bfa'][Math.floor(Math.random() * 4)] });
+      }
+      enemies = enemies.filter(function (en) {
+        en.y += (sp * 0.55 + en.speed) * f;
+        if (!en.passed && en.y > H - 90) {
+          en.passed = true;
+          score += 40;
+          api.setScore(Math.floor(score));
+          api.beep(860, 0.05, 'sine');
+        }
+        if (invuln <= 0 && Math.abs(en.x - playerX) < 40 && Math.abs(en.y - (H - 92)) < 58) {
+          lives--;
+          invuln = 95;
+          speed = Math.max(1.8, speed * 0.45);
+          api.beep(150, 0.22, 'sawtooth');
+          if (lives <= 0) {
+            over = true;
+            api.over('Crash! You scored ' + Math.floor(score) + '.', Math.floor(score));
+          } else {
+            api.msg('Crash! Lives left: ' + lives + '.');
+          }
+          return false;
+        }
+        return en.y < H + 90;
+      });
+      syncData();
+    };
+    function drawCar(x, y, color, isPlayer) {
+      ctx.fillStyle = color;
+      ctx.beginPath(); ctx.roundRect(x - 22, y - 37, 44, 74, 10); ctx.fill();
+      ctx.fillStyle = 'rgba(15,23,42,0.85)';
+      ctx.beginPath(); ctx.roundRect(x - 16, y - 18, 32, 26, 6); ctx.fill();
+      ctx.fillStyle = '#fde68a';
+      ctx.fillRect(x - 17, y + (isPlayer ? -33 : 28), 10, 6);
+      ctx.fillRect(x + 7, y + (isPlayer ? -33 : 28), 10, 6);
+    }
+    api.sess.draw = function () {
+      ctx.fillStyle = '#052e16'; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = '#111827'; ctx.fillRect(ROAD_L - 8, 0, ROAD_R - ROAD_L + 16, H);
+      ctx.strokeStyle = 'rgba(255,255,255,0.75)'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(ROAD_L - 8, 0); ctx.lineTo(ROAD_L - 8, H); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(ROAD_R + 8, 0); ctx.lineTo(ROAD_R + 8, H); ctx.stroke();
+      ctx.strokeStyle = 'rgba(253,224,171,0.8)'; ctx.lineWidth = 4; ctx.setLineDash([26, 38]); ctx.lineDashOffset = -roadOff;
+      [1, 2].forEach(function (i) {
+        var lx = ROAD_L + LANE_W * i;
+        ctx.beginPath(); ctx.moveTo(lx, -40); ctx.lineTo(lx, H + 40); ctx.stroke();
+      });
+      ctx.setLineDash([]);
+      enemies.forEach(function (en) { drawCar(en.x, en.y, en.color, false); });
+      if (!(invuln > 0 && Math.floor(invuln / 6) % 2 === 0)) drawCar(playerX, H - 92, nitroT > 0 ? '#f97316' : '#22d3ee', true);
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('♥'.repeat(Math.max(0, lives)) + '  ' + Math.round(speed * 22) + ' km/h' + (nitroT > 0 ? '  NITRO!' : ''), 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Wordle ---- */
+  STARTERS.wordle = function (api) {
+    var WORDS = ['APPLE', 'BRAVE', 'CRANE', 'DELTA', 'EAGLE', 'FLAME', 'GRAPE', 'HOUSE', 'INDEX', 'JUICE', 'KOALA', 'LEMON', 'MANGO', 'NINJA', 'OCEAN', 'PIANO', 'QUEEN', 'RIVER', 'SOLAR', 'TIGER', 'ULTRA', 'VIVID', 'WATER', 'XENON', 'YOUTH', 'ZEBRA', 'PIXEL', 'LASER', 'CYBER', 'QUEST', 'MAPLE', 'HONEY', 'FROST', 'GLADE'];
+    var target, row, col, guesses, over, wins;
+    function feedback(guess) {
+      var res = new Array(5).fill('absent');
+      var remain = {};
+      for (var i = 0; i < 5; i++) {
+        if (guess[i] === target[i]) res[i] = 'correct';
+        else remain[target[i]] = (remain[target[i]] || 0) + 1;
+      }
+      for (var j = 0; j < 5; j++) {
+        if (res[j] === 'correct') continue;
+        if (remain[guess[j]] > 0) { res[j] = 'present'; remain[guess[j]]--; }
+      }
+      return res;
+    }
+    function render() {
+      var stage = $('domStage');
+      stage.innerHTML = '<div class="wordle-board"></div><div class="wordle-keys"></div>';
+      var boardEl = stage.querySelector('.wordle-board');
+      for (var r = 0; r < 6; r++) {
+        var rowEl = document.createElement('div');
+        rowEl.className = 'wordle-row';
+        for (var c = 0; c < 5; c++) {
+          var cell = document.createElement('div');
+          cell.className = 'wordle-cell';
+          var g = guesses[r];
+          if (g) {
+            cell.textContent = g[c];
+            cell.classList.add('filled', feedback(g)[c]);
+          } else if (r === row && c >= col) {
+            cell.textContent = (guesses[row] || '')[c] || '';
+            if (c === col) cell.classList.add('cursor');
+          }
+          rowEl.appendChild(cell);
+        }
+        boardEl.appendChild(rowEl);
+      }
+      var keysEl = stage.querySelector('.wordle-keys');
+      var rowsDef = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];
+      rowsDef.forEach(function (rowStr, ri) {
+        var kr = document.createElement('div');
+        kr.className = 'wordle-krow';
+        if (ri === 2) {
+          var enter = document.createElement('button');
+          enter.type = 'button'; enter.className = 'wordle-key wide'; enter.textContent = 'ENTER';
+          enter.addEventListener('click', submitGuess);
+          kr.appendChild(enter);
+        }
+        rowStr.split('').forEach(function (L) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'wordle-key';
+          b.textContent = L;
+          b.addEventListener('click', function () { typeLetter(L); });
+          kr.appendChild(b);
+        });
+        if (ri === 2) {
+          var back = document.createElement('button');
+          back.type = 'button'; back.className = 'wordle-key wide'; back.textContent = '⌫';
+          back.addEventListener('click', backspace);
+          kr.appendChild(back);
+        }
+        keysEl.appendChild(kr);
+      });
+    }
+    function syncData() { api.sess.data = { target: target, row: row, col: col, wins: wins, over: over }; }
+    function typeLetter(L) {
+      if (over) return;
+      var cur = (guesses[row] || '').padEnd(5, ' ').split('');
+      for (var i = 0; i < 5; i++) {
+        if (cur[i] === ' ') { cur[i] = L; col = i + 1; break; }
+      }
+      guesses[row] = cur.join('').replace(/ /g, '');
+      api.beep(600, 0.04, 'sine');
+      render(); syncData();
+    }
+    function backspace() {
+      if (over) return;
+      var cur = guesses[row] || '';
+      guesses[row] = cur.slice(0, -1);
+      col = guesses[row].length;
+      render(); syncData();
+    }
+    function submitGuess() {
+      if (over) return;
+      var g = guesses[row] || '';
+      if (g.length < 5) { api.msg('Not enough letters — need 5.'); api.beep(180, 0.1, 'sawtooth'); return; }
+      var fb = feedback(g);
+      if (g === target) {
+        wins++;
+        api.setScore(wins);
+        over = true;
+        api.over('You got it: ' + target + '! Total wins: ' + wins + '.', wins);
+        render(); syncData();
+        var sess = api.sess;
+        setTimeout(function () { if (current === sess) newGame(); }, 2200);
+        return;
+      }
+      row++; col = 0;
+      if (row >= 6) {
+        over = true;
+        api.msg('Out of guesses — the word was ' + target + '.');
+        render(); syncData();
+        var sess2 = api.sess;
+        setTimeout(function () { if (current === sess2) newGame(); }, 2200);
+        return;
+      }
+      api.beep(440, 0.07, 'sine');
+      render(); syncData();
+      api.msg('Row ' + (row + 1) + ' of 6 — keep guessing.');
+    }
+    function onKey(e) {
+      if (current !== api.sess) return;
+      if (/^[a-zA-Z]$/.test(e.key)) typeLetter(e.key.toUpperCase());
+      else if (e.key === 'Enter') submitGuess();
+      else if (e.key === 'Backspace') backspace();
+    }
+    window.addEventListener('keydown', onKey, { signal: api.signal });
+    function newGame() {
+      var next = target;
+      while (next === target) next = WORDS[Math.floor(Math.random() * WORDS.length)];
+      target = next;
+      row = 0; col = 0; guesses = []; over = false;
+      render(); syncData();
+      api.msg('New word — 6 rows. Wins: ' + wins + '.');
+    }
+    function reset() {
+      wins = 0;
+      api.setScore(0);
+      target = WORDS[Math.floor(Math.random() * WORDS.length)];
+      row = 0; col = 0; guesses = []; over = false;
+      render(); syncData();
+      api.msg('Guess the 5-letter word in 6 tries. Type or tap keys.');
+    }
+    reset();
+  };
+
+  /* ---- Sudoku ---- */
+  STARTERS.sudoku = function (api) {
+    var PUZZLE = '530070000600195000098000060800060003400803001700020006060000280000419005000080079';
+    var solution, given, cells, selected, mistakes, t0, started, over;
+    function solveGrid(g) {
+      var pos = g.indexOf(0);
+      if (pos === -1) return true;
+      var r = Math.floor(pos / 9), c = pos % 9;
+      for (var v = 1; v <= 9; v++) {
+        var ok = true;
+        for (var k = 0; k < 9; k++) {
+          if (g[r * 9 + k] === v || g[k * 9 + c] === v) { ok = false; break; }
+        }
+        if (ok) {
+          var br = r - (r % 3), bc = c - (c % 3);
+          for (var dr = 0; dr < 3 && ok; dr++) for (var dc = 0; dc < 3; dc++) {
+            if (g[(br + dr) * 9 + (bc + dc)] === v) { ok = false; break; }
+          }
+        }
+        if (!ok) continue;
+        g[pos] = v;
+        if (solveGrid(g)) return true;
+        g[pos] = 0;
+      }
+      return false;
+    }
+    function render() {
+      var stage = $('domStage');
+      stage.innerHTML = '<div class="su-grid"></div><div class="su-pad"></div>';
+      var grid = stage.querySelector('.su-grid');
+      for (var i = 0; i < 81; i++) {
+        (function (i) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'su-cell' + (given[i] ? ' given' : '') + (selected === i ? ' sel' : '') + (cells[i] && cells[i] !== solution[i] ? ' wrong' : '');
+          if ((Math.floor(i / 9) % 3 === 2) && i < 72) b.classList.add('bb');
+          if ((i % 9) % 3 === 2 && i % 9 !== 8) b.classList.add('br');
+          b.textContent = cells[i] ? String(cells[i]) : '';
+          b.disabled = given[i] || over;
+          b.addEventListener('click', function () { selectCell(i); });
+          grid.appendChild(b);
+        })(i);
+      }
+      var pad = stage.querySelector('.su-pad');
+      for (var n = 1; n <= 9; n++) {
+        (function (n) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'su-pad-btn';
+          b.textContent = String(n);
+          b.addEventListener('click', function () { place(n); });
+          pad.appendChild(b);
+        })(n);
+      }
+      var clr = document.createElement('button');
+      clr.type = 'button';
+      clr.className = 'su-pad-btn su-clear';
+      clr.textContent = '⌫';
+      clr.addEventListener('click', function () { place(0); });
+      pad.appendChild(clr);
+    }
+    function syncData() {
+      api.sess.data = { mistakes: mistakes, filled: cells.filter(function (v, i) { return v && !given[i]; }).length, seconds: started ? Math.floor((Date.now() - t0) / 1000) : 0, selected: selected, over: over };
+    }
+    function selectCell(i) {
+      if (given[i] || over) return;
+      selected = i;
+      api.beep(700, 0.04, 'sine');
+      render(); syncData();
+    }
+    function place(n) {
+      if (over || selected < 0 || given[selected]) return;
+      if (!started) { started = true; }
+      if (n === 0) { cells[selected] = 0; render(); syncData(); return; }
+      if (n === solution[selected]) {
+        cells[selected] = n;
+        api.beep(880, 0.07, 'sine');
+        var done = cells.every(function (v, i) { return v === solution[i]; });
+        render(); syncData();
+        if (done) {
+          over = true;
+          var secs = Math.max(1, Math.floor((Date.now() - t0) / 1000));
+          api.over('Sudoku solved in ' + secs + 's (' + mistakes + ' mistakes).', secs);
+        } else {
+          api.msg('Correct! ' + cells.filter(Boolean).length + ' of 81 filled · ' + mistakes + ' mistakes.');
+        }
+      } else {
+        mistakes++;
+        api.beep(170, 0.14, 'sawtooth');
+        render(); syncData();
+        api.msg('That breaks the rules — mistake ' + mistakes + '. Trust the pairs.');
+      }
+    }
+    function reset() {
+      given = PUZZLE.split('').map(function (ch) { return ch !== '0'; });
+      cells = PUZZLE.split('').map(function (ch) { return parseInt(ch, 10); });
+      solution = cells.slice();
+      solveGrid(solution);
+      cells = PUZZLE.split('').map(function (ch) { return parseInt(ch, 10); });
+      selected = -1; mistakes = 0; started = false; over = false; t0 = Date.now();
+      api.setScore(0);
+      render(); syncData();
+      api.msg('Tap a blank cell, then a number. Timer starts on your first entry.');
+    }
+    api.sess.update = function () {
+      if (!started || over) return;
+      var secs = Math.floor((Date.now() - t0) / 1000);
+      if (api.sess.data.seconds !== secs) {
+        api.sess.data.seconds = secs;
+        api.setScore(secs);
+      }
+    };
+    reset();
+  };
+
+  /* ---- Whack-a-Mole ---- */
+  STARTERS.whack = function (api) {
+    var mole, nextSpawn, score, hits, over, timeLeft;
+    function reset() {
+      mole = null; nextSpawn = 0; score = 0; hits = 0; over = false; timeLeft = 30;
+      api.setScore(0);
+      var stage = $('domStage');
+      stage.innerHTML = '<div class="whack-grid"></div>';
+      var g = stage.firstChild;
+      for (var i = 0; i < 9; i++) {
+        (function (i) {
+          var hole = document.createElement('button');
+          hole.type = 'button';
+          hole.className = 'whack-hole';
+          hole.innerHTML = '<span class="whack-mole">🦔</span>';
+          hole.setAttribute('aria-label', 'Hole ' + (i + 1));
+          hole.addEventListener('click', function () { whack(i, hole); });
+          g.appendChild(hole);
+        })(i);
+      }
+      api.msg('30 seconds — bop the moles! Streaks pay bonuses.');
+      api.sess.data = { hits: 0, mole: null, timeLeft: 30 };
+    }
+    function whack(i, hole) {
+      if (over || !mole || mole.hole !== i) return;
+      hits++;
+      var pts = 100 + Math.min(50, hits * 5);
+      score += pts;
+      api.setScore(score);
+      api.beep(950, 0.06, 'sine');
+      hole.classList.add('bonked');
+      setTimeout(function () { hole.classList.remove('bonked'); }, 180);
+      mole = null;
+      api.sess.data = { hits: hits, mole: null, timeLeft: Math.ceil(timeLeft) };
+      api.msg('Bonked! +' + pts + ' · ' + hits + ' hits.');
+    }
+    api.sess.update = function (dt) {
+      if (over) return;
+      timeLeft -= dt / 1000;
+      var now = performance.now();
+      if (timeLeft <= 0) {
+        over = true;
+        mole = null;
+        renderMoles();
+        api.over('Time! You bonked ' + hits + ' moles for ' + score + ' points.', score);
+        return;
+      }
+      if (!mole && now >= nextSpawn) {
+        mole = { hole: Math.floor(Math.random() * 9), until: now + 780 };
+        nextSpawn = now;
+      }
+      if (mole && now > mole.until) { mole = null; nextSpawn = now + 320; }
+      renderMoles();
+      api.sess.data = { hits: hits, mole: mole ? mole.hole : null, timeLeft: Math.ceil(timeLeft) };
+    };
+    function renderMoles() {
+      var holes = $('domStage').querySelectorAll('.whack-hole');
+      holes.forEach(function (h, i) {
+        h.classList.toggle('up', !!mole && mole.hole === i);
+      });
+    }
+    reset();
+  };
+
+  /* ---- Color Clash (Stroop) ---- */
+  STARTERS.stroop = function (api) {
+    var COLORS = [
+      { name: 'RED', hex: '#ef4444' }, { name: 'BLUE', hex: '#3b82f6' },
+      { name: 'GREEN', hex: '#22c55e' }, { name: 'YELLOW', hex: '#eab308' }
+    ];
+    var wordIdx, inkIdx, score, streak, timeLeft, over, rounds;
+    function newRound() {
+      inkIdx = Math.floor(Math.random() * 4);
+      do { wordIdx = Math.floor(Math.random() * 4); } while (wordIdx === inkIdx);
+      render();
+      syncData();
+    }
+    function render() {
+      var stage = $('domStage');
+      stage.innerHTML = '<div class="stroop-word"></div><div class="stroop-opts"></div>';
+      var w = stage.querySelector('.stroop-word');
+      w.textContent = COLORS[wordIdx].name;
+      w.style.color = COLORS[inkIdx].hex;
+      var opts = stage.querySelector('.stroop-opts');
+      COLORS.forEach(function (c, i) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'stroop-opt';
+        b.style.background = c.hex;
+        b.setAttribute('aria-label', 'Ink color ' + c.name);
+        b.addEventListener('click', function () { answer(i); });
+        opts.appendChild(b);
+      });
+    }
+    function syncData() { api.sess.data = { correctColor: COLORS[inkIdx].name, word: COLORS[wordIdx].name, rounds: rounds, timeLeft: Math.ceil(timeLeft) }; }
+    function answer(i) {
+      if (over) return;
+      rounds++;
+      if (i === inkIdx) {
+        streak++;
+        var pts = 100 + Math.min(100, streak * 15) + Math.round(timeLeft);
+        score += pts;
+        api.setScore(score);
+        api.beep(820, 0.06, 'sine');
+        api.msg('Right ink! +' + pts + ' · streak ×' + streak + '.');
+      } else {
+        streak = 0;
+        api.beep(180, 0.12, 'sawtooth');
+        api.msg('That was the word, not the ink! Streak reset.');
+      }
+      newRound();
+    }
+    function reset() {
+      score = 0; streak = 0; timeLeft = 30; over = false; rounds = 0;
+      api.setScore(0);
+      newRound();
+      api.msg('Click the INK color — ignore what the word says. 30 seconds!');
+    }
+    api.sess.update = function (dt) {
+      if (over) return;
+      timeLeft -= dt / 1000;
+      if (timeLeft <= 0) {
+        over = true;
+        api.over('Time! You scored ' + score + ' over ' + rounds + ' rounds.', score);
+      }
+      syncData();
+    };
+    reset();
+  };
+
+  /* ---- Brain Quiz ---- */
+  STARTERS.brainquiz = function (api) {
+    var CAPITALS = [['France', 'Paris'], ['Japan', 'Tokyo'], ['Canada', 'Ottawa'], ['Egypt', 'Cairo'], ['India', 'New Delhi'], ['Spain', 'Madrid'], ['Italy', 'Rome'], ['Germany', 'Berlin'], ['Australia', 'Canberra'], ['Brazil', 'Brasilia']];
+    var qs, idx, score, timeLeft, over, answered;
+    function shuffle(a) {
+      for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+    function genQuestion() {
+      if (Math.random() < 0.55) {
+        var kind = Math.floor(Math.random() * 3);
+        var a, b, ans, q;
+        if (kind === 0) { a = 3 + Math.floor(Math.random() * 40); b = 5 + Math.floor(Math.random() * 40); ans = a + b; q = 'What is ' + a + ' + ' + b + '?'; }
+        else if (kind === 1) { a = 30 + Math.floor(Math.random() * 60); b = 3 + Math.floor(Math.random() * 25); ans = a - b; q = 'What is ' + a + ' − ' + b + '?'; }
+        else { a = 3 + Math.floor(Math.random() * 11); b = 3 + Math.floor(Math.random() * 11); ans = a * b; q = 'What is ' + a + ' × ' + b + '?'; }
+        var opts = [ans];
+        while (opts.length < 4) {
+          var fake = ans + (Math.floor(Math.random() * 21) - 10);
+          if (fake >= 0 && opts.indexOf(fake) < 0) opts.push(fake);
+        }
+        return { q: q, options: shuffle(opts), correct: ans };
+      }
+      var pair = CAPITALS[Math.floor(Math.random() * CAPITALS.length)];
+      var others = shuffle(CAPITALS.filter(function (p) { return p[1] !== pair[1]; })).slice(0, 3).map(function (p) { return p[1]; });
+      return { q: 'What is the capital of ' + pair[0] + '?', options: shuffle([pair[1]].concat(others)), correct: pair[1] };
+    }
+    function render() {
+      var stage = $('domStage');
+      var cur = qs[idx];
+      stage.innerHTML = '<div class="bq-meta"></div><p class="bq-q"></p><div class="bq-opts"></div>';
+      stage.querySelector('.bq-meta').textContent = 'Question ' + (idx + 1) + ' of ' + qs.length + ' · ' + Math.ceil(timeLeft) + 's';
+      stage.querySelector('.bq-q').textContent = cur ? cur.q : '';
+      var box = stage.querySelector('.bq-opts');
+      if (cur) cur.options.forEach(function (opt, i) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'bq-opt';
+        b.textContent = String(opt);
+        b.addEventListener('click', function () { answer(i); });
+        box.appendChild(b);
+      });
+      api.sess.data = { index: idx, total: qs.length, correctIndex: cur ? cur.options.indexOf(cur.correct) : -1, timeLeft: Math.ceil(timeLeft), score: score };
+    }
+    function answer(i) {
+      if (over || answered || !qs[idx]) return;
+      answered = true;
+      var cur = qs[idx];
+      var correct = String(cur.options[i]) === String(cur.correct);
+      var btns = $('domStage').querySelectorAll('.bq-opt');
+      btns.forEach(function (b, bi) {
+        b.disabled = true;
+        if (String(cur.options[bi]) === String(cur.correct)) b.classList.add('correct');
+        else if (bi === i) b.classList.add('wrong');
+      });
+      if (correct) {
+        var pts = 100 + Math.round(timeLeft) * 5;
+        score += pts;
+        api.setScore(score);
+        api.beep(920, 0.09, 'sine');
+        api.msg('Correct! +' + pts + ' points.');
+      } else {
+        api.beep(170, 0.14, 'sawtooth');
+        api.msg('The answer was ' + cur.correct + '.');
+      }
+      var sess = api.sess;
+      setTimeout(function () {
+        if (current !== sess) return;
+        idx++;
+        if (idx >= qs.length) finish();
+        else { answered = false; timeLeft = 10; render(); syncData2(); }
+      }, 900);
+    }
+    function syncData2() { api.sess.data = { index: idx, total: qs.length, correctIndex: qs[idx] ? qs[idx].options.indexOf(qs[idx].correct) : -1, timeLeft: Math.ceil(timeLeft), score: score }; }
+    function finish() {
+      over = true;
+      api.over('Quiz complete — you scored ' + score + '.', score);
+      api.sess.data = { index: idx, total: qs.length, correctIndex: -1, timeLeft: 0, score: score };
+    }
+    function reset() {
+      qs = [];
+      var used = new Set();
+      while (qs.length < 10) {
+        var q = genQuestion();
+        var key = String(q.correct);
+        if (used.has(key)) continue;
+        used.add(key);
+        qs.push(q);
+      }
+      idx = 0; score = 0; timeLeft = 10; over = false; answered = false;
+      api.setScore(0);
+      render(); syncData2();
+      api.msg('10 questions · 10 seconds each · faster answers pay more.');
+    }
+    api.sess.update = function (dt) {
+      if (over || answered || !qs[idx]) return;
+      timeLeft -= dt / 1000;
+      if (timeLeft <= 2) {
+        var meta = $('domStage').querySelector('.bq-meta');
+        if (meta) meta.textContent = 'Question ' + (idx + 1) + ' of ' + qs.length + ' · ' + Math.max(0, Math.ceil(timeLeft)) + 's';
+      }
+      if (timeLeft <= 0) {
+        answered = true;
+        var cur = qs[idx];
+        var sess = api.sess;
+        api.beep(160, 0.15, 'sawtooth');
+        api.msg('Time up! The answer was ' + cur.correct + '.');
+        $('domStage').querySelectorAll('.bq-opt').forEach(function (b, bi) {
+          b.disabled = true;
+          if (String(cur.options[bi]) === String(cur.correct)) b.classList.add('correct');
+        });
+        setTimeout(function () {
+          if (current !== sess) return;
+          idx++;
+          if (idx >= qs.length) finish();
+          else { answered = false; timeLeft = 10; render(); syncData2(); }
+        }, 900);
+      }
+    };
     reset();
   };
 
