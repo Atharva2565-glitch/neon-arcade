@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#07070b">
+<meta name="description" content="Neon Arcade — six playable browser games: Snake, Pong, Brick Breaker, Flappy, Memory Match and 2048. Beat your best score. Free, no signup.">
+<title>Neon Arcade — Playable Browser Games</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='18' width='52' height='30' rx='10' fill='%238b5cf6'/%3E%3Crect x='14' y='28' width='10' height='4' rx='2' fill='%23fff'/%3E%3Ccircle cx='44' cy='30' r='3' fill='%23fff'/%3E%3Ccircle cx='50' cy='38' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#" id="brandHome">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" width="24" height="24"><rect x="6" y="18" width="52" height="30" rx="10" fill="#8b5cf6"/><rect x="14" y="28" width="10" height="4" rx="2" fill="#fff"/><circle cx="44" cy="30" r="3" fill="#fff"/><circle cx="50" cy="38" r="3" fill="#fff"/></svg>
+    </span>
+    <span>Neon<b>Arcade</b></span>
+  </a>
+  <span class="topbar-tag">6 games · best scores saved locally</span>
+  <button type="button" class="btn ghost small" id="soundBtn">🔊 Sound on</button>
+</header>
+
+<main id="lobbyView">
+  <section class="hero">
+    <p class="hero-badge">Free forever · No signup · Instant play</p>
+    <h1>Pick a cabinet.<br><span class="grad">Beat your best.</span></h1>
+    <p class="hero-sub">Six fully playable games running right in your browser — Snake, Pong, Brick Breaker, Flappy, Memory Match and 2048. No downloads, no accounts. Just you vs. the high score.</p>
+    <div class="hero-stats">
+      <div><b>6</b><span>games</span></div>
+      <div><b id="statPlays">0</b><span>plays by you</span></div>
+      <div><b id="statRecords">0</b><span>records held</span></div>
+    </div>
+  </section>
+
+  <section class="lobby">
+    <div class="section-row">
+      <h2>Game lobby</h2>
+      <p>Click Play — controls are listed on every cabinet.</p>
+    </div>
+    <div class="game-grid" id="gameGrid"></div>
+  </section>
+</main>
+
+<main id="stageView" hidden>
+  <div class="stage-head">
+    <button type="button" class="btn ghost small" id="backBtn">← Lobby</button>
+    <div class="stage-title">
+      <h2 id="hudGame">Game</h2>
+      <p id="hudControls"></p>
+    </div>
+    <div class="hud">
+      <div class="hud-box"><span>Score</span><b id="hudScore">0</b></div>
+      <div class="hud-box"><span>Best</span><b id="hudBest">0</b></div>
+    </div>
+    <button type="button" class="btn primary small" id="restartBtn">↺ Restart</button>
+  </div>
+  <div class="stage-card">
+    <canvas id="cv" width="640" height="420"></canvas>
+    <div id="domStage" hidden></div>
+    <p class="hud-msg" id="hudMsg" role="status"></p>
+    <div class="touch-pad" id="touchPad" hidden>
+      <button type="button" data-dir="left">◀</button>
+      <button type="button" data-dir="up">▲</button>
+      <button type="button" data-dir="down">▼</button>
+      <button type="button" data-dir="right">▶</button>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <p><b>Neon Arcade</b> by <a href="https://atharva2565-glitch.github.io/code-with-atharva-portfolio/">Atharva Suryawanshi</a> · Insert coin to continue 🕹️</p>
+  <p class="fine">Best scores and settings live only in this browser. Keyboard: arrows/WASD · most games also work with mouse or touch.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="script.js?v=1"></script>
+</body>
+</html>
