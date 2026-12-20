@@ -7,7 +7,7 @@
 <meta name="description" content="Neon Arcade — six playable browser games: Snake, Pong, Brick Breaker, Flappy, Memory Match and 2048. Beat your best score. Free, no signup.">
 <title>Neon Arcade — Playable Browser Games</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='18' width='52' height='30' rx='10' fill='%238b5cf6'/%3E%3Crect x='14' y='28' width='10' height='4' rx='2' fill='%23fff'/%3E%3Ccircle cx='44' cy='30' r='3' fill='%23fff'/%3E%3Ccircle cx='50' cy='38' r='3' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <div class="bg-glow" aria-hidden="true"></div>
@@ -29,7 +29,7 @@
     <h1>Pick a cabinet.<br><span class="grad">Beat your best.</span></h1>
     <p class="hero-sub">Six fully playable games running right in your browser — Snake, Pong, Brick Breaker, Flappy, Memory Match and 2048. No downloads, no accounts. Just you vs. the high score.</p>
     <div class="hero-stats">
-      <div><b>6</b><span>games</span></div>
+      <div><b id="statGames">6</b><span>games</span></div>
       <div><b id="statPlays">0</b><span>plays by you</span></div>
       <div><b id="statRecords">0</b><span>records held</span></div>
     </div>
@@ -40,7 +40,12 @@
       <h2>Game lobby</h2>
       <p>Click Play — controls are listed on every cabinet.</p>
     </div>
+    <div class="lobby-tools">
+      <input id="gameSearch" type="search" placeholder="Search games…" aria-label="Search games">
+      <div class="cat-chips" id="catChips" role="group" aria-label="Filter by category"></div>
+    </div>
     <div class="game-grid" id="gameGrid"></div>
+    <p class="lobby-empty" id="lobbyEmpty" hidden>No cabinets match — try another search.</p>
   </section>
 </main>
 
@@ -76,6 +81,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="script.js?v=1"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # 🕹️ Neon Arcade — Playable Browser Games
 
-**Pick a cabinet. Beat your best.** Six fully playable games running entirely in your browser — no downloads, no accounts, no backend. Built in the same dark-premium style as [CodeKhazana](https://atharva2565-glitch.github.io/codekhazana/).
+**Pick a cabinet. Beat your best.** Fourteen fully playable games running entirely in your browser — no downloads, no accounts, no backend. Built in the same dark-premium style as [CodeKhazana](https://atharva2565-glitch.github.io/codekhazana/).
 
 ![Neon Arcade lobby: dark premium theme with six game cards](docs/screenshot.png)
 
@@ -16,13 +16,22 @@
 | 🐦 Flappy | Click / tap / Space to flap through the pipes. |
 | 🃏 Memory Match | Flip cards to find all 8 pairs in the fewest moves. |
 | 🔢 2048 | Arrow keys / WASD / swipe to slide and merge tiles into 2048. |
+| 🧩 Tetris | ←→ move · ↑ rotate · ↓ soft drop · Space hard drop. Next-piece preview and levels. |
+| 👾 Space Invaders | ←→ / mouse move · Space or click to fire. Waves get faster and lower. |
+| 💣 Minesweeper | Click reveals (first click always safe), right-click flags. Beat the clock. |
+| ❌ Tic-Tac-Toe | Click a square — the AI plays near-perfect minimax. Wins are tallied. |
+| 🔤 Hangman | Click letter tiles to guess the tech word before 6 mistakes. |
+| 🔴 Simon | Watch the light sequence, repeat it back — every round adds one. |
+| 🎯 Aim Trainer | 30 seconds of mouse/touch target-clicking. Smaller target, bigger points. |
+| ⚡ Reaction Time | Wait for green, then tap — your reaction time in milliseconds. |
 
 ## ✨ Features
 
 - **Best scores saved locally** — per-game records (fewest moves for Memory) in `localStorage`, shown on every lobby card and in the HUD. Nothing leaves your browser.
 - **WebAudio bleeps** — tiny synthesized sounds for hits, points and game over, with a mute toggle persisted across visits.
 - **Dark premium design** — near-black glass, violet→cyan gradient accent, floating glass top bar — fully responsive, touch controls included.
-- **Instant play** — one shared canvas engine, each game starts the moment you click its card. `Esc`-free navigation via the Lobby button; Restart re-deals any cabinet.
+- **A real hub** — 14 cabinets with live search and category filters (Classic, Puzzle, Arcade, Reflex, Versus AI, Word), NEW badges on fresh games, and per-game play counts on every card.
+- **Instant play** — one shared canvas/DOM engine, each game starts the moment you click its card. The Lobby button exits cleanly and Restart re-deals any cabinet (listeners are aborted, timers guarded).
 
 ## 🚀 Run locally
 
@@ -40,7 +49,7 @@ python -m http.server 8000
 ```
 index.html   # lobby hero + game stage shell
 style.css    # dark premium theme (glass, violet→cyan accent)
-script.js    # lobby, stage plumbing, and all six games
+script.js    # lobby (search/filters), stage plumbing, and all fourteen games
 ```
 
 ## Author
