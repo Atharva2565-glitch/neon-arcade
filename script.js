@@ -81,16 +81,28 @@
     { id: 'simon', title: 'Simon', icon: '🔴', cat: 'Reflex', desc: 'Watch the sequence, repeat it back. Every round adds one more light.', controls: 'Click the pads', bestMode: 'max', bestLabel: 'Best level',  },
     { id: 'aim', title: 'Aim Trainer', icon: '🎯', cat: 'Reflex', desc: '30 seconds, targets pop everywhere. Smaller target, bigger points.', controls: 'Mouse / tap targets', bestMode: 'max', bestLabel: 'Best score',  },
     { id: 'reaction', title: 'Reaction Time', icon: '⚡', cat: 'Reflex', desc: 'Wait for green… then tap as fast as humanly possible. Milliseconds matter.', controls: 'Click when it turns green', bestMode: 'min', bestLabel: 'Fastest (ms)',  },
-    { id: 'fruit', title: 'Fruit Ninja', icon: '🍉', cat: 'Arcade', desc: 'Slice flying fruit with your cursor — but never touch the bombs.', controls: 'Drag / swipe to slice', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'dash', title: 'Neon Dash', icon: '🟦', cat: 'Reflex', desc: 'One-button auto-runner. Jump the spikes, time it right, survive the speed-up.', controls: 'Click / Space / ↑ to jump', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'cannon', title: 'Cannon Strike', icon: '🎯', cat: 'Arcade', desc: 'Aim high, mind the arc, smash the towers with 10 shells. Five points for style… well, fifty.', controls: '↑↓ angle · ←→ power · Space fire', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'stack', title: 'Stack Tower', icon: '🏗️', cat: 'Arcade', desc: 'Drop the sliding block dead-center or watch the overhang fall away.', controls: 'Click / Space to drop', bestMode: 'max', bestLabel: 'Best height', isNew: true },
-    { id: 'highway', title: 'Highway Dodge', icon: '🏎️', cat: 'Arcade', desc: 'Weave through traffic at speed. Near misses pay, crashes cost lives.', controls: '←→ / A D steer · Space nitro', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'wordle', title: 'Wordle', icon: '🟩', cat: 'Word', desc: 'Guess the 5-letter word in 6 tries. Green right, yellow close, grey gone.', controls: 'Type letters · Enter · on-screen keys too', bestMode: 'max', bestLabel: 'Most wins', isNew: true },
-    { id: 'sudoku', title: 'Sudoku', icon: '🔢', cat: 'Puzzle', desc: 'Classic 9×9 with a number pad. Wrong entries count as mistakes — beat the clock.', controls: 'Tap a cell, then a number', bestMode: 'min', bestLabel: 'Fastest (s)', isNew: true },
-    { id: 'whack', title: 'Whack-a-Mole', icon: '🔨', cat: 'Reflex', desc: 'Moles pop, you bop. 30 seconds — streaks add bonus points.', controls: 'Click / tap the mole', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'stroop', title: 'Color Clash', icon: '🎨', cat: 'Reflex', desc: 'The word says RED but the ink is BLUE. Click the ink color, not the word!', controls: 'Click the correct ink color', bestMode: 'max', bestLabel: 'Best score', isNew: true },
-    { id: 'brainquiz', title: 'Brain Quiz', icon: '🧠', cat: 'Puzzle', desc: '10 rapid-fire questions — maths and general knowledge against the clock.', controls: 'Click an answer', bestMode: 'max', bestLabel: 'Best score', isNew: true }
+    { id: 'fruit', title: 'Fruit Ninja', icon: '🍉', cat: 'Arcade', desc: 'Slice flying fruit with your cursor — but never touch the bombs.', controls: 'Drag / swipe to slice', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'dash', title: 'Neon Dash', icon: '🟦', cat: 'Reflex', desc: 'One-button auto-runner. Jump the spikes, time it right, survive the speed-up.', controls: 'Click / Space / ↑ to jump', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'cannon', title: 'Cannon Strike', icon: '🎯', cat: 'Arcade', desc: 'Aim high, mind the arc, smash the towers with 10 shells. Five points for style… well, fifty.', controls: '↑↓ angle · ←→ power · Space fire', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'stack', title: 'Stack Tower', icon: '🏗️', cat: 'Arcade', desc: 'Drop the sliding block dead-center or watch the overhang fall away.', controls: 'Click / Space to drop', bestMode: 'max', bestLabel: 'Best height',  },
+    { id: 'highway', title: 'Highway Dodge', icon: '🏎️', cat: 'Arcade', desc: 'Weave through traffic at speed. Near misses pay, crashes cost lives.', controls: '←→ / A D steer · Space nitro', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'wordle', title: 'Wordle', icon: '🟩', cat: 'Word', desc: 'Guess the 5-letter word in 6 tries. Green right, yellow close, grey gone.', controls: 'Type letters · Enter · on-screen keys too', bestMode: 'max', bestLabel: 'Most wins',  },
+    { id: 'sudoku', title: 'Sudoku', icon: '🔢', cat: 'Puzzle', desc: 'Classic 9×9 with a number pad. Wrong entries count as mistakes — beat the clock.', controls: 'Tap a cell, then a number', bestMode: 'min', bestLabel: 'Fastest (s)',  },
+    { id: 'whack', title: 'Whack-a-Mole', icon: '🔨', cat: 'Reflex', desc: 'Moles pop, you bop. 30 seconds — streaks add bonus points.', controls: 'Click / tap the mole', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'stroop', title: 'Color Clash', icon: '🎨', cat: 'Reflex', desc: 'The word says RED but the ink is BLUE. Click the ink color, not the word!', controls: 'Click the correct ink color', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'brainquiz', title: 'Brain Quiz', icon: '🧠', cat: 'Puzzle', desc: '10 rapid-fire questions — maths and general knowledge against the clock.', controls: 'Click an answer', bestMode: 'max', bestLabel: 'Best score',  },
+    { id: 'doodle', title: 'Doodle Jump', icon: '🦘', cat: 'Reflex', desc: 'Bounce ever upward — steer with ←→, wrap the edges, ride the moving platforms.', controls: '←→ / A D / mouse move', bestMode: 'max', bestLabel: 'Best height', isNew: true },
+    { id: 'crossy', title: 'Crossy Road', icon: '🐔', cat: 'Arcade', desc: 'Hop the lanes, dodge the traffic, beat your furthest row.', controls: 'Arrow keys / WASD / tap quadrant', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'survivors', title: 'Gem Survivors', icon: '💎', cat: 'Arcade', desc: 'Mini survivors arena: auto-fire, magnet gems, endless escalating waves. Move to live.', controls: 'WASD / arrows / drag to move', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'towerdef', title: 'Tower Defense', icon: '🏰', cat: 'Arcade', desc: 'Click tiles to build towers (50g) and stop the waves reaching your base.', controls: 'Click a tile to build · click tower to upgrade', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'asteroid', title: 'Asteroid Dodge', icon: '☄️', cat: 'Arcade', desc: 'Dodge the rock rain, grab the stars, survive the accelerating storm.', controls: '←→ / mouse move', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'connect4', title: 'Connect Four', icon: '🔴', cat: 'Versus AI', desc: 'Drop discs into columns — four in a row beats the minimax AI.', controls: 'Click a column', bestMode: 'max', bestLabel: 'Most wins', isNew: true },
+    { id: 'mastermind', title: 'Mastermind', icon: '🎨', cat: 'Puzzle', desc: 'Crack the 4-color code in 10 guesses. Black pegs right, white pegs close.', controls: 'Tap colors to build a guess', bestMode: 'min', bestLabel: 'Fewest guesses', isNew: true },
+    { id: 'lightsout', title: 'Lights Out', icon: '💡', cat: 'Puzzle', desc: 'Every press toggles neighbors too. Turn the whole 5×5 grid dark.', controls: 'Click a light', bestMode: 'min', bestLabel: 'Fewest moves', isNew: true },
+    { id: 'chimp', title: 'Chimp Test', icon: '🐵', cat: 'Puzzle', desc: 'Click 1→2→3… from memory after the numbers hide. Beat level 12.', controls: 'Click tiles in number order', bestMode: 'max', bestLabel: 'Best level', isNew: true },
+    { id: 'scramble', title: 'Word Scramble', icon: '🔀', cat: 'Word', desc: 'Unscramble the word in 15 seconds. 60 seconds total — streaks pay.', controls: 'Type and press Enter / Submit', bestMode: 'max', bestLabel: 'Best score', isNew: true },
+    { id: 'blackjack', title: 'Blackjack', icon: '🃏', cat: 'Casino', desc: 'Beat the dealer to 21 with a 1,000-chip bankroll. Blackjack pays 3:2.', controls: 'Deal · Hit · Stand buttons', bestMode: 'max', bestLabel: 'Best bankroll', isNew: true },
+    { id: 'slots', title: 'Slot Machine', icon: '🎰', cat: 'Casino', desc: 'Five-hundred-chip spins, jackpot diamonds. How high can your credits climb?', controls: 'Pull the lever (Spin)', bestMode: 'max', bestLabel: 'Best credits', isNew: true }
   ];
   function metaOf(id) {
     for (var i = 0; i < GAMES.length; i++) if (GAMES[i].id === id) return GAMES[i];
@@ -213,7 +225,7 @@
     currentScore = 0;
     setScore(0);
     $('hudBest').textContent = fmtBest(meta);
-    var isDom = ['memory', 'g2048', 'minesweeper', 'tictactoe', 'hangman', 'simon', 'reaction', 'wordle', 'sudoku', 'whack', 'stroop', 'brainquiz'].indexOf(meta.id) >= 0;
+    var isDom = ['memory', 'g2048', 'minesweeper', 'tictactoe', 'hangman', 'simon', 'reaction', 'wordle', 'sudoku', 'whack', 'stroop', 'brainquiz', 'connect4', 'mastermind', 'lightsout', 'chimp', 'scramble', 'blackjack', 'slots'].indexOf(meta.id) >= 0;
     cv.hidden = isDom;
     $('domStage').hidden = !isDom;
     $('touchPad').hidden = meta.id !== 'snake';
@@ -221,6 +233,7 @@
       cv: cv, ctx: ctx, signal: signal, sess: sess,
       setScore: setScore, msg: setMsg,
       over: function (msg, score) { gameOver(meta, msg, score); },
+      record: function (v) { saveBest(meta, v); },
       beep: beep
     };
     var starter = STARTERS[meta.id];
@@ -2740,6 +2753,1417 @@
         }, 900);
       }
     };
+    reset();
+  };
+
+  /* ---- Doodle Jump ---- */
+  STARTERS.doodle = function (api) {
+    var px, py, prevY, vy, platforms, camY, maxH, score, over, tilt;
+    function addPlatform(y) {
+      var moving = Math.random() < 0.22;
+      platforms.push({ x: Math.random() * (W - 110), y: y, w: 78 + Math.random() * 34, moving: moving, vx: moving ? (Math.random() < 0.5 ? -1 : 1) * (1.2 + Math.random()) : 0 });
+    }
+    function reset() {
+      px = W / 2; py = H - 140; vy = 0; tilt = 0;
+      platforms = [{ x: W / 2 - 60, y: H - 44, w: 120, moving: false, vx: 0 }];
+      var y = H - 44;
+      while (y > -600) { y -= 58 + Math.random() * 36; addPlatform(y); }
+      camY = 0; maxH = 0; score = 0; over = false;
+      api.setScore(0);
+      api.msg('Bounce upward! Steer with ←→ / A D or mouse — wrap around the edges.');
+      syncData();
+    }
+    function syncData() { api.sess.data = { score: score, y: Math.round(py), top: Math.round(-camY) }; }
+    cv.addEventListener('pointermove', function (e) { px = canvasPos(e)[0]; }, { signal: api.signal });
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = Math.min(2.6, dt / 16.7);
+      if (keys.ArrowLeft || keys.a) px -= 4.4 * f;
+      if (keys.ArrowRight || keys.d) px += 4.4 * f;
+      if (px < -22) px = W + 22;
+      if (px > W + 22) px = -22;
+      tilt = (keys.ArrowLeft || keys.a) ? -0.18 : (keys.ArrowRight || keys.d) ? 0.18 : 0;
+      prevY = py;
+      vy += 0.42 * f;
+      if (vy > 13) vy = 13;
+      py += vy * f;
+      var feetPrev = prevY + 30, feetNow = py + 30;
+      if (vy > 0) {
+        for (var i = 0; i < platforms.length; i++) {
+          var p = platforms[i];
+          if (px > p.x - 8 && px < p.x + p.w + 8 && feetPrev <= p.y + 4 && feetNow >= p.y) {
+            vy = -11.6;
+            api.beep(640, 0.04, 'sine');
+            break;
+          }
+        }
+      }
+      platforms.forEach(function (p) {
+        if (!p.moving) return;
+        p.x += p.vx * f;
+        if (p.x < 8) { p.x = 8; p.vx = Math.abs(p.vx); }
+        if (p.x + p.w > W - 8) { p.x = W - 8 - p.w; p.vx = -Math.abs(p.vx); }
+      });
+      var heightPx = Math.max(0, (H - 140) - py);
+      if (heightPx > maxH) {
+        maxH = heightPx;
+        var ns = Math.floor(maxH / 10);
+        if (ns !== score) { score = ns; api.setScore(score); }
+      }
+      if (py < camY + 190) camY = py - 190;
+      while (platforms.length && platforms[0].y > camY + H + 80) platforms.shift();
+      var topY = Math.min.apply(null, platforms.map(function (p) { return p.y; }));
+      while (topY > camY - 140) {
+        topY -= 58 + Math.random() * 36;
+        addPlatform(topY);
+      }
+      if (py > camY + H + 60) {
+        over = true;
+        api.beep(150, 0.25, 'sawtooth');
+        api.over('You fell! Height score ' + score + '.', score);
+      }
+      syncData();
+    };
+    api.sess.draw = function () {
+      var g = ctx.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, '#0b1026'); g.addColorStop(1, '#1e1b4b');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = 'rgba(255,255,255,0.6)';
+      for (var i = 0; i < 42; i++) {
+        var sy = (((i * 173) - camY * 0.4) % H + H) % H;
+        ctx.fillRect((i * 173) % W, sy, 2, 2);
+      }
+      platforms.forEach(function (p) {
+        var sy2 = p.y - camY;
+        if (sy2 < -30 || sy2 > H + 30) return;
+        ctx.fillStyle = p.moving ? '#38bdf8' : '#4ade80';
+        ctx.beginPath(); ctx.roundRect(p.x, sy2, p.w, 14, 7); ctx.fill();
+        ctx.fillStyle = 'rgba(255,255,255,0.25)';
+        ctx.fillRect(p.x + 4, sy2 + 3, p.w - 8, 3);
+      });
+      var sy3 = py - camY;
+      ctx.save();
+      ctx.translate(px, sy3 + 14);
+      ctx.rotate(tilt);
+      var pg = ctx.createLinearGradient(-16, -16, 16, 16);
+      pg.addColorStop(0, '#a78bfa'); pg.addColorStop(1, '#22d3ee');
+      ctx.fillStyle = pg;
+      ctx.beginPath(); ctx.arc(0, 0, 17, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#fff';
+      ctx.beginPath(); ctx.arc(-6, -4, 4.4, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(7, -4, 4.4, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#111827';
+      ctx.beginPath(); ctx.arc(-4.5, -4, 2, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(8.5, -4, 2, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    };
+    reset();
+  };
+
+  /* ---- Crossy Road ---- */
+  STARTERS.crossy = function (api) {
+    var COLS = 9, TW = Math.floor(W / COLS), TH = 46;
+    var player, rowsByIdx, maxRow, moveCd, over, hopT;
+    function genRow(r) {
+      if (r <= 1) return { type: 'grass', trees: [], cars: [], dir: 1, speed: 0 };
+      if (Math.random() < 0.52) {
+        var trees = [];
+        var n = Math.floor(Math.random() * 4);
+        for (var i = 0; i < n; i++) {
+          var c = Math.floor(Math.random() * COLS);
+          if (trees.indexOf(c) < 0) trees.push(c);
+        }
+        return { type: 'grass', trees: trees, cars: [], dir: 1, speed: 0 };
+      }
+      var dir = Math.random() < 0.5 ? 1 : -1;
+      var speed = 95 + Math.random() * 130;
+      var cars = [];
+      var x = Math.random() * 200;
+      while (x < W + 100) { cars.push({ x: x, w: 58 + Math.random() * 26 }); x += 170 + Math.random() * 150; }
+      return { type: 'road', trees: [], cars: cars, dir: dir, speed: speed };
+    }
+    function rowAt(r) {
+      if (!rowsByIdx[r]) rowsByIdx[r] = genRow(r);
+      return rowsByIdx[r];
+    }
+    function reset() {
+      rowsByIdx = {};
+      player = { col: 4, row: 0 };
+      maxRow = 0; moveCd = 0; over = false; hopT = 0;
+      api.setScore(0);
+      api.msg('Hop with arrows / WASD (or tap toward a side). Reach the top fields — avoid cars!');
+      syncData();
+    }
+    function syncData() {
+      api.sess.data = { row: player.row, col: player.col, score: maxRow * 10, over: over };
+    }
+    function hop(dc, dr) {
+      if (over || moveCd > 0) return;
+      var nc = Math.max(0, Math.min(COLS - 1, player.col + dc));
+      var nr = Math.max(0, player.row + dr);
+      var rowObj = rowAt(nr);
+      if (rowObj.type === 'grass' && rowObj.trees.indexOf(nc) >= 0) {
+        api.beep(180, 0.08, 'sawtooth');
+        moveCd = 90;
+        return;
+      }
+      player.col = nc; player.row = nr;
+      moveCd = 115; hopT = 1;
+      if (nr > maxRow) {
+        maxRow = nr;
+        api.setScore(maxRow * 10);
+      }
+      api.beep(680, 0.04, 'sine');
+      syncData();
+    }
+    cv.addEventListener('pointerdown', function (e) {
+      var p = canvasPos(e);
+      var camRow = Math.max(0, player.row - 6);
+      var sy = H - 60 - (player.row - camRow) * TH;
+      var pcx = player.col * TW + TW / 2;
+      var dx = p[0] - pcx, dy = -(p[1] - (sy + TH / 2));
+      if (Math.abs(dx) > Math.abs(dy)) hop(dx > 0 ? 1 : -1, 0);
+      else hop(0, dy > 0 ? 1 : -1);
+    }, { signal: api.signal });
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = dt / 1000;
+      moveCd -= dt;
+      if (hopT > 0) hopT = Math.max(0, hopT - dt / 130);
+      if (keys.ArrowUp || keys.w) hop(0, 1);
+      else if (keys.ArrowDown || keys.s) hop(0, -1);
+      else if (keys.ArrowLeft || keys.a) hop(-1, 0);
+      else if (keys.ArrowRight || keys.d) hop(1, 0);
+      var camRow = Math.max(0, player.row - 6);
+      for (var r = camRow; r <= camRow + 12; r++) {
+        var rowObj = rowAt(r);
+        if (rowObj.type !== 'road') continue;
+        rowObj.cars.forEach(function (car) {
+          car.x += rowObj.dir * rowObj.speed * f;
+          if (car.x > W + 40) car.x = -car.w - 10;
+          if (car.x < -car.w - 40) car.x = W + 10;
+        });
+      }
+      var prow = rowAt(player.row);
+      if (prow.type === 'road') {
+        var pcx2 = player.col * TW + TW / 2;
+        var dead = prow.cars.some(function (car) { return pcx2 + 18 > car.x && pcx2 - 18 < car.x + car.w; });
+        if (dead) {
+          over = true;
+          api.beep(140, 0.3, 'sawtooth');
+          api.over('Flattened by traffic at row ' + player.row + '! Score ' + (maxRow * 10) + '.', maxRow * 10);
+        }
+      }
+      syncData();
+    };
+    api.sess.draw = function () {
+      ctx.fillStyle = '#052e16'; ctx.fillRect(0, 0, W, H);
+      var camRow = Math.max(0, player.row - 6);
+      for (var sr = 0; sr <= 10; sr++) {
+        var wr = camRow + sr;
+        var y = H - 60 - sr * TH;
+        if (y < -TH) continue;
+        var rowObj = rowAt(wr);
+        if (rowObj.type === 'road') {
+          ctx.fillStyle = '#27272a'; ctx.fillRect(0, y, W, TH);
+          ctx.fillStyle = 'rgba(253,224,171,0.85)';
+          for (var dx2 = 0; dx2 < W; dx2 += 46) ctx.fillRect(dx2 + 6, y + TH / 2 - 2, 24, 4);
+          rowObj.cars.forEach(function (car) {
+            ctx.fillStyle = '#e11d48';
+            ctx.beginPath(); ctx.roundRect(car.x, y + 8, car.w, TH - 16, 8); ctx.fill();
+            ctx.fillStyle = '#bae6fd';
+            ctx.fillRect(car.x + 8, y + 13, car.w - 16, 12);
+            ctx.fillStyle = '#fde68a';
+            ctx.fillRect(car.x + (rowObj.dir > 0 ? car.w - 7 : 2), y + 12, 5, 8);
+            ctx.fillRect(car.x + (rowObj.dir > 0 ? car.w - 7 : 2), y + TH - 20, 5, 8);
+          });
+        } else {
+          ctx.fillStyle = ((wr + Math.floor(player.col)) % 2 === 0) ? '#14532d' : '#166534';
+          ctx.fillRect(0, y, W, TH);
+          ctx.fillStyle = '#15803d';
+          ctx.fillRect(0, y, W, TH);
+          ctx.fillStyle = 'rgba(74,222,128,0.16)';
+          for (var c2 = 0; c2 < COLS; c2++) if ((wr + c2) % 2 === 0) ctx.fillRect(c2 * TW, y, TW, TH);
+          rowObj.trees.forEach(function (tc) {
+            var tx = tc * TW + TW / 2;
+            ctx.fillStyle = '#78350f'; ctx.fillRect(tx - 3, y + TH - 16, 6, 12);
+            ctx.fillStyle = '#22c55e';
+            ctx.beginPath(); ctx.moveTo(tx - 18, y + TH - 10); ctx.lineTo(tx, y + 4); ctx.lineTo(tx + 18, y + TH - 10); ctx.closePath(); ctx.fill();
+          });
+        }
+        if (wr === player.row) {
+          var px = player.col * TW + TW / 2;
+          var bounce = hopT > 0 ? Math.sin(hopT * Math.PI) * -10 : 0;
+          ctx.font = '34px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillText('🐔', px, y + TH / 2 - 2 + bounce);
+        }
+      }
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+      ctx.fillText('Row ' + player.row + ' · Best row ' + maxRow, 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Gem Survivors ---- */
+  STARTERS.survivors = function (api) {
+    var player, enemies, bullets, gems, parts, kills, gemsGot, elapsed, spawnT, fireT, over, ptr, ptrActive;
+    function reset() {
+      player = { x: W / 2, y: H / 2, hp: 5, level: 1, xp: 0, dmg: 1, rate: 460, speed: 2.7, invuln: 0, face: 0 };
+      enemies = []; bullets = []; gems = []; parts = [];
+      kills = 0; gemsGot = 0; elapsed = 0; spawnT = 0; fireT = 0; over = false;
+      ptr = null; ptrActive = false;
+      api.setScore(0);
+      api.msg('Move to survive — your weapon auto-fires at the nearest foe. Grab gems to level up.');
+      syncData();
+    }
+    function syncData() {
+      api.sess.data = { kills: kills, gems: gemsGot, hp: player.hp, level: player.level, enemies: enemies.length, seconds: Math.floor(elapsed) };
+    }
+    function scoreNow() { return kills * 10 + gemsGot * 5 + Math.floor(elapsed) * 2; }
+    function spawnEnemy() {
+      var side = Math.floor(Math.random() * 4);
+      var x, y;
+      if (side === 0) { x = Math.random() * W; y = -24; }
+      else if (side === 1) { x = W + 24; y = Math.random() * H; }
+      else if (side === 2) { x = Math.random() * W; y = H + 24; }
+      else { x = -24; y = Math.random() * H; }
+      var hp = 2 + Math.floor(elapsed / 22);
+      enemies.push({ x: x, y: y, hp: hp, maxHp: hp, speed: 0.75 + Math.random() * 0.6 + elapsed * 0.004, r: 15 + Math.random() * 5, wob: Math.random() * 6 });
+    }
+    cv.addEventListener('pointerdown', function (e) { ptrActive = true; ptr = canvasPos(e); }, { signal: api.signal });
+    cv.addEventListener('pointermove', function (e) { if (ptrActive) ptr = canvasPos(e); }, { signal: api.signal });
+    window.addEventListener('pointerup', function () { ptrActive = false; ptr = null; }, { signal: api.signal });
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = Math.min(2.6, dt / 16.7);
+      elapsed += dt / 1000;
+      var mx = 0, my = 0;
+      if (keys.ArrowLeft || keys.a) mx -= 1;
+      if (keys.ArrowRight || keys.d) mx += 1;
+      if (keys.ArrowUp || keys.w) my -= 1;
+      if (keys.ArrowDown || keys.s) my += 1;
+      if (ptrActive && ptr && !mx && !my) {
+        var dx0 = ptr[0] - player.x, dy0 = ptr[1] - player.y;
+        var d0 = Math.hypot(dx0, dy0);
+        if (d0 > 8) { mx = dx0 / d0; my = dy0 / d0; }
+      }
+      var ml = Math.hypot(mx, my) || 1;
+      if (mx || my) player.face = Math.atan2(my, mx);
+      player.x = Math.max(16, Math.min(W - 16, player.x + (mx / ml) * player.speed * f * ((mx || my) ? 1 : 0)));
+      player.y = Math.max(16, Math.min(H - 16, player.y + (my / ml) * player.speed * f * ((mx || my) ? 1 : 0)));
+      if (player.invuln > 0) player.invuln -= f;
+      spawnT += dt;
+      var interval = Math.max(260, 780 - elapsed * 9);
+      if (spawnT > interval) { spawnT = 0; spawnEnemy(); if (elapsed > 45 && Math.random() < 0.5) spawnEnemy(); }
+      fireT -= dt;
+      var nearest = null, nd = 1e9;
+      enemies.forEach(function (e) {
+        var d = Math.hypot(e.x - player.x, e.y - player.y);
+        if (d < nd) { nd = d; nearest = e; }
+      });
+      if (nearest && fireT <= 0 && nd < 360) {
+        var ang = Math.atan2(nearest.y - player.y, nearest.x - player.x);
+        bullets.push({ x: player.x + Math.cos(ang) * 18, y: player.y + Math.sin(ang) * 18, vx: Math.cos(ang) * 7, vy: Math.sin(ang) * 7 });
+        fireT = player.rate;
+        api.beep(760, 0.04, 'square');
+      }
+      bullets = bullets.filter(function (b) {
+        b.x += b.vx * f; b.y += b.vy * f;
+        if (b.x < -20 || b.x > W + 20 || b.y < -20 || b.y > H + 20) return false;
+        for (var i = 0; i < enemies.length; i++) {
+          var e = enemies[i];
+          if (Math.hypot(b.x - e.x, b.y - e.y) < e.r + 5) {
+            e.hp -= player.dmg;
+            e.x += b.vx * 0.35; e.y += b.vy * 0.35;
+            if (e.hp <= 0) {
+              enemies.splice(i, 1);
+              kills++;
+              gems.push({ x: e.x, y: e.y });
+              for (var k = 0; k < 6; k++) parts.push({ x: e.x, y: e.y, vx: (Math.random() - 0.5) * 4, vy: (Math.random() - 0.5) * 4, t: 0 });
+              api.beep(980, 0.05, 'sine');
+            }
+            return false;
+          }
+        }
+        return true;
+      });
+      enemies.forEach(function (e) {
+        var ang = Math.atan2(player.y - e.y, player.x - e.x);
+        e.x += Math.cos(ang) * e.speed * f;
+        e.y += Math.sin(ang) * e.speed * f;
+        e.wob += 0.08 * f;
+        if (player.invuln <= 0 && Math.hypot(e.x - player.x, e.y - player.y) < e.r + 15) {
+          player.hp--;
+          player.invuln = 70;
+          e.x -= Math.cos(ang) * 30; e.y -= Math.sin(ang) * 30;
+          api.beep(160, 0.15, 'sawtooth');
+          if (player.hp <= 0) {
+            over = true;
+            api.over('The swarm got you at ' + Math.floor(elapsed) + 's — score ' + scoreNow() + '.', scoreNow());
+          } else {
+            api.msg('Hit! Hearts left: ' + player.hp + '.');
+          }
+        }
+      });
+      gems = gems.filter(function (gm) {
+        var dx = player.x - gm.x, dy = player.y - gm.y;
+        var d = Math.hypot(dx, dy);
+        if (d < 95 && d > 1) { gm.x += dx / d * 3.2 * f; gm.y += dy / d * 3.2 * f; }
+        if (d < 24) {
+          gemsGot++;
+          player.xp++;
+          api.setScore(scoreNow());
+          api.beep(1180, 0.05, 'sine');
+          if (player.xp >= 8) levelUp();
+          return false;
+        }
+        return true;
+      });
+      parts = parts.filter(function (p) { p.x += p.vx * f; p.y += p.vy * f; p.t += f; return p.t < 22; });
+      api.setScore(scoreNow());
+      syncData();
+    };
+    function levelUp() {
+      player.xp = 0;
+      player.level++;
+      var kind = player.level % 3;
+      var what;
+      if (kind === 0) { player.dmg += 1; what = 'Damage up!'; }
+      else if (kind === 1) { player.speed += 0.35; what = 'Speed up!'; }
+      else { player.rate = Math.max(190, player.rate - 55); what = 'Faster fire!'; }
+      api.msg('Level ' + player.level + '! ' + what);
+      api.beep(880, 0.16, 'sine');
+    }
+    api.sess.draw = function () {
+      ctx.fillStyle = '#070714'; ctx.fillRect(0, 0, W, H);
+      ctx.strokeStyle = 'rgba(255,255,255,0.045)';
+      for (var gx = 0; gx <= W; gx += 40) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke(); }
+      for (var gy = 0; gy <= H; gy += 40) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke(); }
+      gems.forEach(function (gm) {
+        ctx.save(); ctx.translate(gm.x, gm.y); ctx.rotate(performance.now() / 400);
+        ctx.fillStyle = '#22d3ee';
+        ctx.beginPath(); ctx.moveTo(0, -9); ctx.lineTo(7, 0); ctx.lineTo(0, 9); ctx.lineTo(-7, 0); ctx.closePath(); ctx.fill();
+        ctx.restore();
+      });
+      enemies.forEach(function (e) {
+        var wob = Math.sin(e.wob) * 2;
+        ctx.fillStyle = e.hp > 3 ? '#dc2626' : '#9333ea';
+        ctx.beginPath(); ctx.arc(e.x, e.y + wob, e.r, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#fff';
+        ctx.beginPath(); ctx.arc(e.x - 5, e.y - 3 + wob, 3.4, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(e.x + 5, e.y - 3 + wob, 3.4, 0, Math.PI * 2); ctx.fill();
+        if (e.maxHp > 2) {
+          ctx.fillStyle = 'rgba(255,255,255,0.25)'; ctx.fillRect(e.x - 14, e.y - e.r - 10, 28, 4);
+          ctx.fillStyle = '#4ade80'; ctx.fillRect(e.x - 14, e.y - e.r - 10, 28 * Math.max(0, e.hp / e.maxHp), 4);
+        }
+      });
+      parts.forEach(function (p) {
+        ctx.fillStyle = 'rgba(251,191,36,' + Math.max(0, 1 - p.t / 22) + ')';
+        ctx.beginPath(); ctx.arc(p.x, p.y, 3, 0, Math.PI * 2); ctx.fill();
+      });
+      ctx.fillStyle = '#fde68a';
+      bullets.forEach(function (b) { ctx.beginPath(); ctx.arc(b.x, b.y, 3.4, 0, Math.PI * 2); ctx.fill(); });
+      if (!(player.invuln > 0 && Math.floor(player.invuln / 5) % 2 === 0)) {
+        ctx.save(); ctx.translate(player.x, player.y); ctx.rotate(player.face);
+        var pg = ctx.createLinearGradient(-14, 0, 18, 0);
+        pg.addColorStop(0, '#a78bfa'); pg.addColorStop(1, '#22d3ee');
+        ctx.fillStyle = pg;
+        ctx.beginPath(); ctx.moveTo(18, 0); ctx.lineTo(-12, 12); ctx.lineTo(-8, 0); ctx.lineTo(-12, -12); ctx.closePath(); ctx.fill();
+        ctx.restore();
+      }
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('♥'.repeat(Math.max(0, player.hp)) + '  Lv ' + player.level + '  ⏱ ' + Math.floor(elapsed) + 's', 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Tower Defense ---- */
+  STARTERS.towerdef = function (api) {
+    var CELL = 40, COLS = 16;
+    var PATH = [[-20, 100], [190, 100], [190, 290], [430, 290], [430, 130], [660, 130]];
+    var segLens = [], totalLen = 0;
+    for (var si = 0; si < PATH.length - 1; si++) {
+      var l = Math.hypot(PATH[si + 1][0] - PATH[si][0], PATH[si + 1][1] - PATH[si][1]);
+      segLens.push(l); totalLen += l;
+    }
+    function posAt(d) {
+      var acc = 0;
+      for (var i = 0; i < segLens.length; i++) {
+        if (d <= acc + segLens[i]) {
+          var t = (d - acc) / segLens[i];
+          return [PATH[i][0] + (PATH[i + 1][0] - PATH[i][0]) * t, PATH[i][1] + (PATH[i + 1][1] - PATH[i][1]) * t];
+        }
+        acc += segLens[i];
+      }
+      return PATH[PATH.length - 1].slice();
+    }
+    function distToSeg(px, py, x1, y1, x2, y2) {
+      var dx = x2 - x1, dy = y2 - y1;
+      var t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / (dx * dx + dy * dy || 1)));
+      return Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+    }
+    function isPathCell(cx, cy) {
+      var px = cx * CELL + CELL / 2, py = cy * CELL + CELL / 2;
+      for (var i = 0; i < PATH.length - 1; i++) {
+        if (distToSeg(px, py, PATH[i][0], PATH[i][1], PATH[i + 1][0], PATH[i + 1][1]) < 30) return true;
+      }
+      return false;
+    }
+    var towers, enemies, projs, gold, wave, base, score, spawnLeft, spawnT, betweenT, over, waveBonusGiven;
+    function reset() {
+      towers = []; enemies = []; projs = [];
+      gold = 130; wave = 0; base = 20; score = 0;
+      spawnLeft = 0; spawnT = 0; betweenT = 900; over = false; waveBonusGiven = false;
+      api.setScore(0);
+      api.msg('Click a grass tile to build a tower (50g). Click a tower to upgrade it. Wave 1 marches in…');
+      syncData();
+    }
+    function syncData() {
+      api.sess.data = { gold: gold, wave: wave, towers: towers.length, enemies: enemies.length, base: base, score: score };
+    }
+    function startWave() {
+      wave++;
+      spawnLeft = 6 + wave * 2;
+      spawnT = 0;
+      api.msg('Wave ' + wave + ' incoming — ' + spawnLeft + ' enemies!');
+      api.beep(500, 0.1, 'sine');
+    }
+    cv.addEventListener('pointerdown', function (e) {
+      if (over) return;
+      var p = canvasPos(e);
+      var cx = Math.floor(p[0] / CELL), cy = Math.floor(p[1] / CELL);
+      if (cx < 0 || cy < 0 || cx >= COLS || cy >= 10) return;
+      var existing = towers.filter(function (t) { return t.col === cx && t.row === cy; })[0];
+      if (existing) {
+        if (gold >= 50) { gold -= 50; existing.dmg += 1; existing.level++; api.msg('Tower upgraded — damage ' + existing.dmg + '.'); api.beep(760, 0.07); }
+        else api.msg('Not enough gold to upgrade (50g).');
+        syncData();
+        return;
+      }
+      if (isPathCell(cx, cy)) { api.msg('Cannot build on the road!'); api.beep(180, 0.08, 'sawtooth'); return; }
+      if (gold < 50) { api.msg('Need 50g for a tower — you have ' + gold + 'g.'); api.beep(180, 0.08, 'sawtooth'); return; }
+      gold -= 50;
+      towers.push({ col: cx, row: cy, x: cx * CELL + CELL / 2, y: cy * CELL + CELL / 2, cd: 0, dmg: 1, level: 1, range: 112, angle: -Math.PI / 2 });
+      api.beep(660, 0.08);
+      api.msg('Tower built! Gold left: ' + gold + 'g.');
+      syncData();
+    }, { signal: api.signal });
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = Math.min(2.6, dt / 16.7);
+      if (spawnLeft > 0) {
+        spawnT += dt;
+        if (spawnT > 640) {
+          spawnT = 0;
+          spawnLeft--;
+          var boss = (wave % 5 === 0) && spawnLeft === 0;
+          var hp = boss ? (60 + wave * 14) : (3 + wave * 2);
+          enemies.push({ d: 0, hp: hp, maxHp: hp, speed: boss ? 34 : 62 + wave * 4, bounty: boss ? 60 : 7 + wave, boss: boss, x: -20, y: 100 });
+        }
+      } else if (!enemies.length) {
+        if (wave > 0 && !waveBonusGiven) {
+          waveBonusGiven = true;
+          gold += 25 + wave * 5;
+          score += wave * 100;
+          api.setScore(score);
+          api.msg('Wave ' + wave + ' cleared! Bonus gold. Next wave soon…');
+          api.beep(990, 0.14, 'sine');
+          betweenT = 1400;
+        }
+        betweenT -= dt;
+        if (betweenT <= 0) { startWave(); waveBonusGiven = false; betweenT = 1600; }
+      }
+      enemies = enemies.filter(function (en) {
+        en.d += en.speed * dt / 1000;
+        var pos = posAt(en.d);
+        en.x = pos[0]; en.y = pos[1];
+        if (en.d >= totalLen) {
+          base -= en.boss ? 5 : 2;
+          api.beep(160, 0.2, 'sawtooth');
+          if (base <= 0) {
+            over = true;
+            api.over('The base fell on wave ' + wave + ' — score ' + score + '.', score);
+          } else {
+            api.msg('Enemy leaked! Base HP ' + base + '.');
+          }
+          return false;
+        }
+        return true;
+      });
+      if (over) return;
+      towers.forEach(function (t) {
+        t.cd -= dt;
+        var best = null, bestD = -1;
+        enemies.forEach(function (en) {
+          var d = Math.hypot(en.x - t.x, en.y - t.y);
+          if (d <= t.range && en.d > bestD) { bestD = en.d; best = en; }
+        });
+        if (best) t.angle = Math.atan2(best.y - t.y, best.x - t.x);
+        if (best && t.cd <= 0) {
+          t.cd = Math.max(300, 640 - (t.level - 1) * 70);
+          projs.push({ x: t.x, y: t.y, target: best, dmg: t.dmg, speed: 5.2 });
+        }
+      });
+      projs = projs.filter(function (pr) {
+        var tgt = pr.target;
+        if (!tgt || tgt.hp <= 0 || enemies.indexOf(tgt) < 0) return false;
+        var dx = tgt.x - pr.x, dy = tgt.y - pr.y;
+        var d = Math.hypot(dx, dy);
+        var step = pr.speed * f;
+        if (d < Math.max(10, step)) {
+          tgt.hp -= pr.dmg;
+          if (tgt.hp <= 0) {
+            gold += tgt.bounty;
+            score += tgt.boss ? 250 : 10;
+            api.setScore(score);
+            api.beep(880, 0.05, 'sine');
+          }
+          return false;
+        }
+        pr.x += dx / d * step; pr.y += dy / d * step;
+        return true;
+      });
+      syncData();
+    };
+    api.sess.draw = function () {
+      ctx.fillStyle = '#14532d'; ctx.fillRect(0, 0, W, H);
+      for (var gy = 0; gy < 11; gy++) for (var gx = 0; gx < COLS; gx++) {
+        if ((gx + gy) % 2 === 0) { ctx.fillStyle = 'rgba(255,255,255,0.045)'; ctx.fillRect(gx * CELL, gy * CELL, CELL, CELL); }
+      }
+      ctx.strokeStyle = '#92400e'; ctx.lineWidth = 34; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+      ctx.beginPath();
+      PATH.forEach(function (p, i) { if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); });
+      ctx.stroke();
+      ctx.strokeStyle = 'rgba(253,224,171,0.7)'; ctx.lineWidth = 3; ctx.setLineDash([16, 18]);
+      ctx.beginPath();
+      PATH.forEach(function (p, i) { if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); });
+      ctx.stroke(); ctx.setLineDash([]);
+      towers.forEach(function (t) {
+        ctx.fillStyle = '#334155'; ctx.fillRect(t.x - 15, t.y - 13, 30, 26);
+        ctx.save(); ctx.translate(t.x, t.y); ctx.rotate(t.angle);
+        ctx.fillStyle = '#94a3b8'; ctx.fillRect(0, -4, 24 + t.level * 3, 8);
+        ctx.restore();
+        ctx.fillStyle = '#38bdf8';
+        ctx.beginPath(); ctx.arc(t.x, t.y, 6 + t.level, 0, Math.PI * 2); ctx.fill();
+        if (t.level > 1) { ctx.fillStyle = '#fff'; ctx.font = '800 10px Inter'; ctx.textAlign = 'center'; ctx.fillText(t.level, t.x, t.y + 3); }
+      });
+      enemies.forEach(function (en) {
+        var r = en.boss ? 22 : 13;
+        ctx.fillStyle = en.boss ? '#dc2626' : '#a78bfa';
+        ctx.beginPath(); ctx.arc(en.x, en.y, r, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = 'rgba(0,0,0,0.35)';
+        ctx.fillRect(en.x - r, en.y - r - 12, r * 2, 5);
+        ctx.fillStyle = '#4ade80';
+        ctx.fillRect(en.x - r, en.y - r - 12, r * 2 * Math.max(0, en.hp / en.maxHp), 5);
+        if (en.boss) { ctx.font = '16px sans-serif'; ctx.textAlign = 'center'; ctx.fillText('👑', en.x, en.y - r - 14); }
+      });
+      ctx.fillStyle = '#fde68a';
+      projs.forEach(function (pr) { ctx.beginPath(); ctx.arc(pr.x, pr.y, 3.6, 0, Math.PI * 2); ctx.fill(); });
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('💰 ' + gold + 'g · Wave ' + Math.max(1, wave) + ' · Base ♥ ' + Math.max(0, base) + ' · Towers ' + towers.length, 12, 24);
+    };
+    reset();
+  };
+
+  /* ---- Asteroid Dodge ---- */
+  STARTERS.asteroid = function (api) {
+    var shipX, rocks, stars, lives, elapsed, spawnT, starT, invuln, over, score;
+    function reset() {
+      shipX = W / 2;
+      rocks = []; stars = [];
+      lives = 3; elapsed = 0; spawnT = 0; starT = 0; invuln = 0; over = false; score = 0;
+      api.setScore(0);
+      api.msg('Dodge the rocks, grab the stars. ←→ / mouse to steer.');
+      syncData();
+    }
+    function syncData() {
+      api.sess.data = { lives: lives, rocks: rocks.length, seconds: Math.floor(elapsed), playerX: Math.round(shipX) };
+    }
+    cv.addEventListener('pointermove', function (e) {
+      shipX = Math.max(24, Math.min(W - 24, canvasPos(e)[0]));
+    }, { signal: api.signal });
+    api.sess.update = function (dt) {
+      if (over) return;
+      var f = Math.min(2.6, dt / 16.7);
+      elapsed += dt / 1000;
+      if (keys.ArrowLeft || keys.a) shipX -= 5 * f;
+      if (keys.ArrowRight || keys.d) shipX += 5 * f;
+      shipX = Math.max(24, Math.min(W - 24, shipX));
+      if (invuln > 0) invuln -= f;
+      score = Math.floor(elapsed) * 10;
+      api.setScore(score);
+      spawnT += dt;
+      var interval = Math.max(240, 760 - elapsed * 7);
+      if (spawnT > interval) {
+        spawnT = 0;
+        rocks.push({ x: 30 + Math.random() * (W - 60), y: -30, vy: 2.2 + Math.random() * 2 + elapsed * 0.012, vx: (Math.random() - 0.5) * 1.4, r: 16 + Math.random() * 16, rot: Math.random() * 6, vr: (Math.random() - 0.5) * 0.06, verts: Array.from({ length: 8 }, function () { return 0.7 + Math.random() * 0.5; }) });
+      }
+      starT += dt;
+      if (starT > 2600) { starT = 0; stars.push({ x: 40 + Math.random() * (W - 80), y: -24, vy: 1.8 }); }
+      var sy = H - 52;
+      rocks = rocks.filter(function (r) {
+        r.x += r.vx * f; r.y += r.vy * f; r.rot += r.vr * f;
+        if (r.x < r.r) { r.x = r.r; r.vx = Math.abs(r.vx); }
+        if (r.x > W - r.r) { r.x = W - r.r; r.vx = -Math.abs(r.vx); }
+        if (invuln <= 0 && Math.hypot(r.x - shipX, r.y - sy) < r.r + 17) {
+          lives--;
+          invuln = 95;
+          api.beep(160, 0.18, 'sawtooth');
+          if (lives <= 0) {
+            over = true;
+            api.over('Ship destroyed after ' + Math.floor(elapsed) + 's — score ' + score + '.', score);
+          } else {
+            api.msg('Rock hit! Hull lives left: ' + lives + '.');
+          }
+          return false;
+        }
+        return r.y < H + 50;
+      });
+      stars = stars.filter(function (s) {
+        s.y += s.vy * f;
+        if (Math.hypot(s.x - shipX, s.y - sy) < 34) {
+          score += 25;
+          api.beep(1180, 0.08, 'sine');
+          api.msg('Star collected! +' + 25 + ' · Score ' + score + '.');
+          return false;
+        }
+        return s.y < H + 30;
+      });
+      syncData();
+    };
+    api.sess.draw = function () {
+      ctx.fillStyle = '#020617'; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = 'rgba(255,255,255,0.6)';
+      for (var i = 0; i < 46; i++) {
+        var sy2 = (((i * 173) + elapsed * 26) % H + H) % H;
+        ctx.fillRect((i * 173) % W, sy2, 2, 2);
+      }
+      stars.forEach(function (s) {
+        ctx.fillStyle = '#fde68a';
+        ctx.font = '24px sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText('⭐', s.x, s.y);
+      });
+      rocks.forEach(function (r) {
+        ctx.save(); ctx.translate(r.x, r.y); ctx.rotate(r.rot);
+        ctx.fillStyle = '#78716c';
+        ctx.beginPath();
+        r.verts.forEach(function (v, i) {
+          var ang = i / r.verts.length * Math.PI * 2;
+          var px = Math.cos(ang) * r.r * v, py = Math.sin(ang) * r.r * v;
+          if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+        });
+        ctx.closePath(); ctx.fill();
+        ctx.fillStyle = 'rgba(0,0,0,0.25)';
+        ctx.beginPath(); ctx.arc(-r.r * 0.3, -r.r * 0.2, r.r * 0.22, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+      });
+      if (!(invuln > 0 && Math.floor(invuln / 5) % 2 === 0)) {
+        var flick = 8 + Math.random() * 7;
+        ctx.fillStyle = '#fb923c';
+        ctx.beginPath(); ctx.moveTo(shipX - 7, H - 34); ctx.lineTo(shipX, H - 30 + flick); ctx.lineTo(shipX + 7, H - 34); ctx.closePath(); ctx.fill();
+        var pg = ctx.createLinearGradient(shipX - 22, 0, shipX + 22, 0);
+        pg.addColorStop(0, '#22d3ee'); pg.addColorStop(1, '#8b5cf6');
+        ctx.fillStyle = pg;
+        ctx.beginPath();
+        ctx.moveTo(shipX, H - 78);
+        ctx.lineTo(shipX + 24, H - 36);
+        ctx.lineTo(shipX, H - 44);
+        ctx.lineTo(shipX - 24, H - 36);
+        ctx.closePath(); ctx.fill();
+      }
+      ctx.fillStyle = '#fff'; ctx.font = '800 15px Inter, sans-serif'; ctx.textAlign = 'left';
+      ctx.fillText('♥'.repeat(Math.max(0, lives)) + '  ' + Math.floor(elapsed) + 's', 14, 26);
+    };
+    reset();
+  };
+
+  /* ---- Connect Four ---- */
+  STARTERS.connect4 = function (api) {
+    var ROWS = 6, COLS = 7;
+    var board, wins, lock;
+    function winnerOf(b) {
+      var dirs = [[0, 1], [1, 0], [1, 1], [1, -1]];
+      for (var r = 0; r < ROWS; r++) for (var c = 0; c < COLS; c++) {
+        var v = b[r * COLS + c];
+        if (!v) continue;
+        for (var d = 0; d < dirs.length; d++) {
+          var dr = dirs[d][0], dc = dirs[d][1];
+          var ok = true;
+          for (var k = 1; k < 4; k++) {
+            var nr = r + dr * k, nc = c + dc * k;
+            if (nr < 0 || nr >= ROWS || nc < 0 || nc >= COLS || b[nr * COLS + nc] !== v) { ok = false; break; }
+          }
+          if (ok) return v;
+        }
+      }
+      return b.every(function (x) { return !!x; }) ? 'draw' : null;
+    }
+    function scoreWindow(cells, piece) {
+      var opp = piece === 1 ? 2 : 1, s = 0, mine = 0, empty = 0, theirs = 0;
+      cells.forEach(function (v) { if (v === piece) mine++; else if (v === opp) theirs++; else empty++; });
+      if (mine === 4) s += 100;
+      else if (mine === 3 && empty === 1) s += 12;
+      else if (mine === 2 && empty === 2) s += 4;
+      if (theirs === 3 && empty === 1) s -= 18;
+      if (theirs === 4) s -= 1000;
+      return s;
+    }
+    function evaluate(b) {
+      var s = 0, r, c, cells;
+      for (r = 0; r < ROWS; r++) { cells = []; for (c = 0; c < COLS; c++) cells.push(b[r * COLS + c]); s += scoreWindow(cells, 2); }
+      for (c = 0; c < COLS; c++) { cells = []; for (r = 0; r < ROWS; r++) cells.push(b[r * COLS + c]); s += scoreWindow(cells, 2); }
+      var winFor = function (r, c, dr, dc) {
+        cells = [];
+        for (var k = 0; k < 4; k++) cells.push(b[(r + dr * k) * COLS + (c + dc * k)]);
+        return scoreWindow(cells, 2);
+      };
+      for (r = 0; r < ROWS; r++) for (c = 0; c < COLS; c++) {
+        if (c + 3 < COLS) s += winFor(r, c, 0, 1);
+        if (r + 3 < ROWS) s += winFor(r, c, 1, 0);
+        if (r + 3 < ROWS && c + 3 < COLS) s += winFor(r, c, 1, 1);
+        if (r + 3 < ROWS && c - 3 >= 0) s += winFor(r, c, 1, -1);
+      }
+      return s;
+    }
+    function minimax(b, depth, alpha, beta, isMax) {
+      var w = winnerOf(b);
+      if (w === 2) return 10000 + depth;
+      if (w === 1) return -10000 - depth;
+      if (w === 'draw') return 0;
+      if (depth === 0) return evaluate(b);
+      if (isMax) {
+        var val = -Infinity;
+        for (var c = 0; c < COLS; c++) {
+          if (b[c]) continue;
+          var r2 = dropRow(b, c);
+          b[r2 * COLS + c] = 2;
+          val = Math.max(val, minimax(b, depth - 1, alpha, beta, false));
+          b[r2 * COLS + c] = 0;
+          alpha = Math.max(alpha, val);
+          if (alpha >= beta) break;
+        }
+        return val;
+      }
+      var val2 = Infinity;
+      for (var c2 = 0; c2 < COLS; c2++) {
+        if (b[c2]) continue;
+        var r3 = dropRow(b, c2);
+        b[r3 * COLS + c2] = 1;
+        val2 = Math.min(val2, minimax(b, depth - 1, alpha, beta, true));
+        b[r3 * COLS + c2] = 0;
+        beta = Math.min(beta, val2);
+        if (alpha >= beta) break;
+      }
+      return val2;
+    }
+    function dropRow(b, col) {
+      for (var r = ROWS - 1; r >= 0; r--) if (!b[r * COLS + col]) return r;
+      return -1;
+    }
+    function aiPick() {
+      var best = -Infinity, cands = [];
+      for (var c = 0; c < COLS; c++) {
+        if (board[c]) continue;
+        var r = dropRow(board, c);
+        board[r * COLS + c] = 2;
+        var s = minimax(board, 4, -Infinity, Infinity, false);
+        board[r * COLS + c] = 0;
+        if (s > best) { best = s; cands = [c]; }
+        else if (s === best) cands.push(c);
+      }
+      return cands[Math.floor(Math.random() * cands.length)];
+    }
+    function render() {
+      var stage = $('domStage');
+      if (!stage.querySelector('.c4-grid')) stage.innerHTML = '<div class="c4-grid"></div>';
+      var g = stage.querySelector('.c4-grid');
+      g.innerHTML = '';
+      for (var i = 0; i < ROWS * COLS; i++) {
+        (function (i) {
+          var col = i % COLS;
+          var cell = document.createElement('button');
+          cell.type = 'button';
+          cell.className = 'c4-cell';
+          cell.setAttribute('aria-label', 'Column ' + (col + 1));
+          var d = document.createElement('span');
+          d.className = 'c4-disc' + (board[i] === 1 ? ' p1' : board[i] === 2 ? ' p2' : '');
+          cell.appendChild(d);
+          cell.disabled = lock || !!board[i];
+          cell.addEventListener('click', function () { drop(col); });
+          g.appendChild(cell);
+        })(i);
+      }
+    }
+    function syncData() { api.sess.data = { wins: wins, board: board.join(''), turn: lock ? 'AI' : 'X' }; }
+    function endRound(w) {
+      lock = true;
+      render();
+      if (w === 1) {
+        wins++;
+        api.setScore(wins);
+        api.over('Four in a row — you win! Total wins: ' + wins + '.', wins);
+        api.beep(990, 0.16, 'sine');
+      } else if (w === 2) {
+        api.msg('AI connects four. Wins ' + wins + ' — new round coming up.');
+        api.beep(180, 0.15, 'sawtooth');
+      } else {
+        api.msg('Drawn board. Wins ' + wins + '.');
+      }
+      syncData();
+      var sess = api.sess;
+      setTimeout(function () { if (current === sess) newRound(); }, 1700);
+    }
+    function drop(col) {
+      if (lock || board[col]) return;
+      var r = dropRow(board, col);
+      if (r < 0) return;
+      board[r * COLS + col] = 1;
+      api.beep(620, 0.06, 'sine');
+      var w = winnerOf(board);
+      render(); syncData();
+      if (w) { endRound(w); return; }
+      lock = true;
+      render();
+      var sess = api.sess;
+      setTimeout(function () {
+        if (current !== sess) return;
+        var ac = aiPick();
+        if (ac !== undefined) {
+          var ar = dropRow(board, ac);
+          board[ar * COLS + ac] = 2;
+          api.beep(440, 0.06, 'sine');
+        }
+        lock = false;
+        var w2 = winnerOf(board);
+        render(); syncData();
+        if (w2) endRound(w2);
+        else api.msg('Your turn (red). Wins ' + wins + '.');
+      }, 420);
+    }
+    function newRound() {
+      board = new Array(COLS * ROWS).fill(0);
+      lock = false;
+      render(); syncData();
+      api.msg('Your turn (red). Wins ' + wins + '.');
+    }
+    function reset() {
+      wins = 0;
+      api.setScore(0);
+      board = new Array(COLS * ROWS).fill(0);
+      lock = false;
+      render(); syncData();
+      api.msg('Click a column to drop a disc. Four in a row wins — the AI sees 4 moves ahead.');
+    }
+    reset();
+  };
+
+  /* ---- Mastermind ---- */
+  STARTERS.mastermind = function (api) {
+    var PEGCOLORS = ['#ef4444', '#3b82f6', '#22c55e', '#f59e0b', '#a855f7', '#ec4899'];
+    var code, currentGuess, history, over;
+    function feedback(guess) {
+      var blacks = 0, whites = 0;
+      var remain = {};
+      var used = [false, false, false, false];
+      for (var i = 0; i < 4; i++) {
+        if (guess[i] === code[i]) { blacks++; used[i] = true; }
+      }
+      for (var j = 0; j < 4; j++) {
+        if (used[j]) continue;
+        if (!remain[code[j]] && !used[code.indexOf(code[j])]) { /* noop guard */ }
+      }
+      var pool = [];
+      for (var k = 0; k < 4; k++) if (guess[k] !== code[k]) pool.push(code[k]);
+      var poolUsed = new Array(4).fill(false);
+      for (var m = 0; m < 4; m++) {
+        if (guess[m] === code[m]) continue;
+        for (var n = 0; n < pool.length; n++) {
+          if (!poolUsed[n] && pool[n] === guess[m]) { whites++; poolUsed[n] = true; break; }
+        }
+      }
+      return { blacks: blacks, whites: whites };
+    }
+    function render() {
+      var stage = $('domStage');
+      var html = '<div class="mm-board">';
+      history.forEach(function (h) {
+        html += '<div class="mm-row">';
+        h.guess.forEach(function (ci) { html += '<span class="mm-peg" style="background:' + PEGCOLORS[ci] + '"></span>'; });
+        html += '<span class="mm-fb">' + '<i class="mm-dot black"></i>'.repeat(h.fb.blacks) + '<i class="mm-dot white"></i>'.repeat(h.fb.whites) + '</span></div>';
+      });
+      html += '<div class="mm-row current">';
+      for (var s = 0; s < 4; s++) {
+        html += '<button type="button" class="mm-slot" data-slot="' + s + '">' + (currentGuess[s] !== undefined ? '<span class="mm-peg" style="background:' + PEGCOLORS[currentGuess[s]] + '"></span>' : '') + '</button>';
+      }
+      html += '</div>';
+      if (over) html += '<div class="mm-code">Code was ' + code.map(function (ci) { return '<span class="mm-peg small" style="background:' + PEGCOLORS[ci] + '"></span>'; }).join(' ') + '</div>';
+      html += '</div>';
+      html += '<div class="mm-palette">';
+      PEGCOLORS.forEach(function (col, ci) {
+        html += '<button type="button" class="mm-pal" data-ci="' + ci + '" style="background:' + col + '" aria-label="Color ' + (ci + 1) + '"></button>';
+      });
+      html += '<button type="button" class="btn ghost small" id="mmUndo">⌫ Undo</button>';
+      html += '<button type="button" class="btn primary small" id="mmCheck" ' + (currentGuess.length === 4 && !over ? '' : 'disabled') + '>Check guess</button>';
+      html += '</div>';
+      stage.innerHTML = html;
+      stage.querySelectorAll('.mm-pal').forEach(function (b) {
+        b.addEventListener('click', function () { addPeg(parseInt(b.dataset.ci, 10)); });
+      });
+      stage.querySelectorAll('.mm-slot').forEach(function (b) {
+        b.addEventListener('click', function () { popPeg(); });
+      });
+      var undo = $('mmUndo'); if (undo) undo.addEventListener('click', popPeg);
+      var check = $('mmCheck'); if (check) check.addEventListener('click', submit);
+      syncData();
+    }
+    function syncData() { api.sess.data = { attempts: history.length, current: currentGuess.length, over: over }; }
+    function addPeg(ci) {
+      if (over || currentGuess.length >= 4) return;
+      currentGuess.push(ci);
+      api.beep(600 + ci * 60, 0.05, 'sine');
+      render();
+    }
+    function popPeg() {
+      if (over || !currentGuess.length) return;
+      currentGuess.pop();
+      render();
+    }
+    function submit() {
+      if (over || currentGuess.length < 4) return;
+      var fb = feedback(currentGuess);
+      history.push({ guess: currentGuess.slice(), fb: fb });
+      var attempts = history.length;
+      api.setScore(attempts);
+      currentGuess = [];
+      if (fb.blacks === 4) {
+        over = true;
+        api.beep(990, 0.18, 'sine');
+        api.over('Code cracked in ' + attempts + ' guesses!', attempts);
+      } else if (attempts >= 10) {
+        over = true;
+        api.msg('Out of guesses — the code is revealed above.');
+        api.beep(160, 0.2, 'sawtooth');
+      } else {
+        api.beep(520, 0.07, 'sine');
+        api.msg('Guess ' + attempts + ' of 10 — ' + fb.blacks + ' exact, ' + fb.whites + ' right color wrong spot.');
+      }
+      render();
+    }
+    function reset() {
+      code = [];
+      for (var i = 0; i < 4; i++) code.push(Math.floor(Math.random() * 6));
+      currentGuess = [];
+      history = [];
+      over = false;
+      api.setScore(0);
+      render();
+      api.msg('Build a 4-color guess from the palette, then Check. 10 attempts.');
+    }
+    reset();
+  };
+
+  /* ---- Lights Out ---- */
+  STARTERS.lightsout = function (api) {
+    var N = 5;
+    var grid, moves, over;
+    function press(r, c) {
+      [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]].forEach(function (d) {
+        var nr = r + d[0], nc = c + d[1];
+        if (nr >= 0 && nc >= 0 && nr < N && nc < N) grid[nr * N + nc] = !grid[nr * N + nc];
+      });
+    }
+    function render() {
+      var stage = $('domStage');
+      stage.innerHTML = '<div class="lo-grid"></div>';
+      var g = stage.firstChild;
+      for (var i = 0; i < N * N; i++) {
+        (function (i) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'lo-cell' + (grid[i] ? ' on' : '');
+          b.setAttribute('aria-label', 'Light ' + (i + 1));
+          b.addEventListener('click', function () { toggle(i); });
+          g.appendChild(b);
+        })(i);
+      }
+      api.sess.data = { moves: moves, lit: grid.filter(Boolean).length, over: over };
+    }
+    function toggle(i) {
+      if (over) return;
+      press(Math.floor(i / N), i % N);
+      moves++;
+      api.setScore(moves);
+      api.beep(660, 0.05, 'sine');
+      render();
+      if (!grid.some(Boolean)) {
+        over = true;
+        api.over('All lights out in ' + moves + ' moves!', moves);
+      } else {
+        api.msg(moves + ' moves · ' + grid.filter(Boolean).length + ' lights still on.');
+      }
+    }
+    function reset() {
+      grid = new Array(N * N).fill(false);
+      for (var k = 0; k < 14; k++) {
+        press(Math.floor(Math.random() * N), Math.floor(Math.random() * N));
+      }
+      moves = 0; over = false;
+      api.setScore(0);
+      render();
+      api.msg('Click a light — it and its neighbours toggle. Turn everything off in as few moves as you can.');
+    }
+    reset();
+  };
+
+  /* ---- Chimp Test ---- */
+  STARTERS.chimp = function (api) {
+    var SLOTS = 12;
+    var levelN, tiles, expected, hiding, doneCount, over, completed;
+    function shuffle(a) {
+      for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+      return a;
+    }
+    function newLayout() {
+      var positions = shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]).slice(0, levelN);
+      tiles = new Array(SLOTS).fill(null);
+      positions.forEach(function (slotPos, idx) { tiles[slotPos] = idx + 1; });
+      expected = 1; hiding = false; doneCount = 0;
+      render();
+      syncData();
+    }
+    function render() {
+      var stage = $('domStage');
+      if (!stage.querySelector('.chimp-grid')) stage.innerHTML = '<div class="chimp-grid"></div>';
+      var g = stage.querySelector('.chimp-grid');
+      g.innerHTML = '';
+      tiles.forEach(function (num, slot) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chimp-tile';
+        if (num === null) { b.classList.add('empty'); b.disabled = true; }
+        else if (doneCount >= num) { b.classList.add('done'); b.textContent = num; b.disabled = true; }
+        else if (hiding) { b.classList.add('hidden-num'); b.textContent = ''; }
+        else b.textContent = num;
+        b.setAttribute('aria-label', 'Tile');
+        b.addEventListener('click', function () { hit(b, num); });
+        g.appendChild(b);
+      });
+    }
+    function syncData() { api.sess.data = { level: levelN, progress: doneCount, hiding: hiding, completed: completed, over: over }; }
+    function hit(btn, num) {
+      if (over || num === null) return;
+      if (num === expected) {
+        btn.classList.add('done');
+        btn.textContent = num;
+        doneCount++;
+        expected++;
+        api.beep(700 + doneCount * 40, 0.06, 'sine');
+        if (doneCount === 1) hiding = true;
+        if (doneCount >= levelN) {
+          completed = levelN;
+          api.setScore(completed);
+          api.beep(990, 0.14, 'sine');
+          if (levelN >= SLOTS) {
+            over = true;
+            api.over('Perfect memory — all 12 tiles cleared (chimp level)!', completed);
+            render(); syncData();
+            return;
+          }
+          levelN++;
+          api.msg('Level ' + completed + ' cleared! Now ' + levelN + ' tiles.');
+          newLayout();
+          return;
+        }
+        if (hiding) {
+          var stage = $('domStage');
+          stage.querySelectorAll('.chimp-tile').forEach(function (el, idx) {
+            if (tiles[idx] !== null && !el.classList.contains('done')) { el.classList.add('hidden-num'); el.textContent = ''; }
+          });
+        }
+        api.msg('Good — ' + doneCount + ' of ' + levelN + '. Keep going from memory.');
+        syncData();
+      } else {
+        over = true;
+        api.beep(160, 0.18, 'sawtooth');
+        api.over('Wrong tile — you cleared up to level ' + completed + '.', completed);
+        render(); syncData();
+      }
+    }
+    function reset() {
+      levelN = 4; completed = 0; over = false;
+      api.setScore(0);
+      newLayout();
+      api.msg('Tap 1, 2, 3… in order. After your first tap the numbers vanish — pure memory.');
+    }
+    reset();
+  };
+
+  /* ---- Word Scramble ---- */
+  STARTERS.scramble = function (api) {
+    var WORDS = ['JAVASCRIPT', 'KEYBOARD', 'TREASURE', 'GALAXY', 'PIXEL', 'CIPHER', 'NETWORK', 'ARCADE', 'PUZZLE', 'VECTOR', 'QUANTUM', 'HORIZON', 'MYSTERY', 'CAPTAIN', 'DIAMOND', 'FALCON', 'ZEPHYR', 'LABYRINTH', 'COMPASS', 'OBSIDIAN', 'PHANTOM', 'VOLCANIC'];
+    var word, scrambled, solved, streak, score, totalLeft, wordLeft, over;
+    function scrambleWord(w) {
+      var arr = w.split('');
+      var out = arr.slice();
+      do {
+        for (var i = arr.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = out[i]; out[i] = out[j]; out[j] = t;
+        }
+      } while (out.join('') === w);
+      return out.join('');
+    }
+    function newWord() {
+      var next = word;
+      while (!next || next === word) next = WORDS[Math.floor(Math.random() * WORDS.length)];
+      word = next;
+      scrambled = scrambleWord(word);
+      wordLeft = 15;
+      render();
+      syncData();
+    }
+    function render() {
+      var stage = $('domStage');
+      stage.innerHTML =
+        '<div class="scr-word"></div>' +
+        '<form class="scr-form"><input id="scrInput" type="text" autocomplete="off" maxlength="12" placeholder="Type the word…"><button type="submit" class="btn primary small">Submit</button></form>' +
+        '<div class="scr-meta"></div>';
+      stage.querySelector('.scr-word').textContent = scrambled.split('').join(' ');
+      stage.querySelector('.scr-meta').textContent = 'Word ' + (solved + 1) + ' · ' + Math.ceil(wordLeft) + 's for this word · ' + Math.ceil(totalLeft) + 's total · Solved: ' + solved;
+      var form = stage.querySelector('.scr-form');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        submitGuess(stage.querySelector('#scrInput').value.trim().toUpperCase());
+      });
+    }
+    function syncData() { api.sess.data = { scrambled: scrambled, solved: solved, timeLeft: Math.ceil(totalLeft) }; }
+    function submitGuess(g) {
+      if (over) return;
+      if (g === word) {
+        solved++;
+        streak++;
+        var pts = 100 + Math.round(wordLeft) * 5 + streak * 10;
+        score += pts;
+        api.setScore(score);
+        api.record(score);
+        api.beep(920, 0.09, 'sine');
+        api.msg('Correct: ' + word + '! +' + pts + ' (streak ×' + streak + ').');
+        newWord();
+      } else {
+        streak = 0;
+        api.beep(170, 0.12, 'sawtooth');
+        api.msg(g ? '"' + g + '" is not it — streak reset. Try again!' : 'Type a guess first.');
+        var inp = $('domStage').querySelector('#scrInput');
+        if (inp) inp.focus();
+      }
+    }
+    function reset() {
+      solved = 0; streak = 0; score = 0; totalLeft = 60; over = false; word = null;
+      api.setScore(0);
+      newWord();
+      api.msg('Unscramble each word in 15s — you have 60s total. Fast answers pay more.');
+    }
+    api.sess.update = function (dt) {
+      if (over) return;
+      totalLeft -= dt / 1000;
+      wordLeft -= dt / 1000;
+      if (wordLeft <= 0) {
+        streak = 0;
+        api.msg('Time up on that word — it was ' + word + '.');
+        newWord();
+        return;
+      }
+      if (totalLeft <= 0) {
+        over = true;
+        api.over('Time! You solved ' + solved + ' words for ' + score + ' points.', score);
+        return;
+      }
+      var meta = $('domStage').querySelector('.scr-meta');
+      if (meta && Math.floor(totalLeft) !== Math.floor(totalLeft + dt / 1000)) {
+        meta.textContent = 'Word ' + (solved + 1) + ' · ' + Math.ceil(wordLeft) + 's for this word · ' + Math.ceil(totalLeft) + 's total · Solved: ' + solved;
+      }
+      syncData();
+    };
+    reset();
+  };
+
+  /* ---- Blackjack ---- */
+  STARTERS.blackjack = function (api) {
+    var SUITS = ['♠', '♥', '♦', '♣'];
+    var bankroll, player, dealer, phase, message;
+    function randCard() {
+      var ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
+      var r = ranks[Math.floor(Math.random() * ranks.length)];
+      var val = r === 'A' ? 11 : (['J', 'Q', 'K'].indexOf(r) >= 0 ? 10 : parseInt(r, 10));
+      return { rank: r, suit: SUITS[Math.floor(Math.random() * 4)], val: val, ace: r === 'A' };
+    }
+    function handValue(cards) {
+      var total = 0, aces = 0;
+      cards.forEach(function (c) { total += c.val; if (c.ace) aces++; });
+      while (total > 21 && aces > 0) { total -= 10; aces--; }
+      return total;
+    }
+    function cardHtml(c, hidden) {
+      if (hidden) return '<div class="bj-card bj-back">?</div>';
+      var red = (c.suit === '♥' || c.suit === '♦');
+      return '<div class="bj-card' + (red ? ' red' : '') + '"><span>' + c.rank + c.suit + '</span></div>';
+    }
+    function render() {
+      var stage = $('domStage');
+      var dealerHtml = dealer.map(function (c, i) { return cardHtml(c, phase === 'play' && i === 1); }).join('');
+      var playerHtml = player.map(function (c) { return cardHtml(c, false); }).join('');
+      var pTotal = handValue(player);
+      var dTotal = phase === 'play' ? handValue([dealer[0]]) : handValue(dealer);
+      stage.innerHTML =
+        '<div class="bj-table">' +
+        '<div class="bj-row"><span class="bj-label">Dealer · ' + (phase === 'play' ? dTotal + '+?' : dTotal) + '</span><div class="bj-cards">' + dealerHtml + '</div></div>' +
+        '<div class="bj-row"><span class="bj-label">You · ' + pTotal + '</span><div class="bj-cards">' + playerHtml + '</div></div>' +
+        '<div class="bj-bank">Bankroll: <b>' + bankroll + '</b> chips · Bet 100</div>' +
+        '<div class="bj-controls"></div></div>';
+      var ctl = stage.querySelector('.bj-controls');
+      if (phase === 'idle') {
+        ctl.innerHTML = bankroll >= 100 ? '<button type="button" class="btn primary">Deal (100)</button>' : '<span class="bj-broke">Out of chips — press Restart to buy back in.</span>';
+        var dealBtn = ctl.querySelector('button');
+        if (dealBtn) dealBtn.addEventListener('click', deal);
+      } else if (phase === 'play') {
+        ctl.innerHTML = '<button type="button" class="btn primary" id="bjHit">Hit</button><button type="button" class="btn ghost" id="bjStand">Stand</button>';
+        $('bjHit').addEventListener('click', hit);
+        $('bjStand').addEventListener('click', stand);
+      }
+      api.sess.data = { bankroll: bankroll, phase: phase, playerTotal: pTotal };
+    }
+    function settle(result) {
+      phase = 'idle';
+      var payout = 0;
+      if (result === 'blackjack') payout = 250;
+      else if (result === 'win') payout = 200;
+      else if (result === 'push') payout = 100;
+      bankroll += payout;
+      api.setScore(bankroll);
+      api.record(bankroll);
+      render();
+      if (result === 'blackjack') { api.msg('BLACKJACK! +250 back (150 profit). Bankroll ' + bankroll + '.'); api.beep(990, 0.16, 'sine'); }
+      else if (result === 'win') { api.msg('You win! Bankroll ' + bankroll + '.'); api.beep(880, 0.12, 'sine'); }
+      else if (result === 'push') { api.msg('Push — bet returned. Bankroll ' + bankroll + '.'); }
+      else { api.msg('Dealer wins. Bankroll ' + bankroll + '.'); api.beep(180, 0.14, 'sawtooth'); }
+      api.sess.data = { bankroll: bankroll, phase: phase, playerTotal: handValue(player) };
+    }
+    function deal() {
+      if (bankroll < 100) return;
+      bankroll -= 100;
+      player = [randCard(), randCard()];
+      dealer = [randCard(), randCard()];
+      phase = 'play';
+      api.setScore(bankroll);
+      render();
+      var pv = handValue(player);
+      if (pv === 21) {
+        if (handValue(dealer) === 21) settle('push');
+        else settle('blackjack');
+      } else {
+        api.msg('You have ' + pv + '. Hit or stand?');
+        api.beep(620, 0.05, 'sine');
+      }
+    }
+    function hit() {
+      if (phase !== 'play') return;
+      player.push(randCard());
+      api.beep(620, 0.05, 'sine');
+      var pv = handValue(player);
+      render();
+      if (pv > 21) settle('lose');
+      else if (pv === 21) stand();
+      else api.msg('You have ' + pv + '. Hit or stand?');
+    }
+    function stand() {
+      if (phase !== 'play') return;
+      phase = 'dealer';
+      render();
+      var sess = api.sess;
+      setTimeout(function () {
+        if (current !== sess) return;
+        while (handValue(dealer) < 17) dealer.push(randCard());
+        var dv = handValue(dealer), pv = handValue(player);
+        render();
+        if (dv > 21 || pv > dv) settle('win');
+        else if (pv === dv) settle('push');
+        else settle('lose');
+      }, 450);
+    }
+    function reset() {
+      bankroll = 1000;
+      player = []; dealer = [];
+      phase = 'idle';
+      api.setScore(bankroll);
+      api.record(bankroll);
+      render();
+      api.msg('Bankroll 1,000 chips · 100 per hand. Blackjack pays 3:2. Press Deal.');
+    }
+    reset();
+  };
+
+  /* ---- Slot Machine ---- */
+  STARTERS.slots = function (api) {
+    var SYMBOLS = ['🍒', '🍋', '🔔', '⭐', '🍇', '💎'];
+    var WEIGHTED = ['🍒', '🍒', '🍒', '🍋', '🍋', '🔔', '🍇', '⭐', '💎'];
+    var PAYOUTS = { '💎': 1000, '⭐': 500, '🔔': 300, '🍒': 200, '🍋': 200, '🍇': 200 };
+    var credits, lastWin, spinning, spinTimer, reels;
+    function pick() { return WEIGHTED[Math.floor(Math.random() * WEIGHTED.length)]; }
+    function render() {
+      var stage = $('domStage');
+      stage.innerHTML =
+        '<div class="slot-machine">' +
+        '<div class="slot-reels">' + reels.map(function (s) { return '<div class="slot-reel">' + s + '</div>'; }).join('') + '</div>' +
+        '<div class="slot-credits">Credits <b>' + credits + '</b> · Bet 50 · Last win <b>' + lastWin + '</b></div>' +
+        '<button type="button" class="btn primary slot-spin" ' + (spinning || credits < 50 ? 'disabled' : '') + '>🎰 Spin (50)</button>' +
+        '</div>';
+      var btn = stage.querySelector('.slot-spin');
+      if (btn) btn.addEventListener('click', spin);
+      api.sess.data = { credits: credits, lastWin: lastWin, spinning: spinning };
+    }
+    function spin() {
+      if (spinning) return;
+      if (credits < 50) { api.msg('Out of credits — press Restart to reload 1,000.'); return; }
+      credits -= 50;
+      spinning = true;
+      api.setScore(credits);
+      render();
+      api.beep(500, 0.08, 'square');
+      var ticks = 0;
+      spinTimer = setInterval(function () {
+        reels = [pick(), pick(), pick()];
+        render();
+        api.beep(600 + ticks * 30, 0.03, 'square');
+        ticks++;
+        if (ticks >= 9) {
+          clearInterval(spinTimer);
+          spinning = false;
+          var finalSyms = [pick(), pick(), pick()];
+          reels = finalSyms;
+          var win = 0;
+          if (finalSyms[0] === finalSyms[1] && finalSyms[1] === finalSyms[2]) win = PAYOUTS[finalSyms[0]] || 200;
+          else if (finalSyms[0] === finalSyms[1] || finalSyms[1] === finalSyms[2] || finalSyms[0] === finalSyms[2]) win = 75;
+          lastWin = win;
+          credits += win;
+          api.setScore(credits);
+          api.record(credits);
+          render();
+          if (win >= 500) api.msg('JACKPOT! +' + win + ' credits — bankroll ' + credits + '.');
+          else if (win > 0) api.msg('Nice — +' + win + ' credits. Bankroll ' + credits + '.');
+          else api.msg(credits < 50 ? 'Out of credits — press Restart to reload.' : 'No win this spin. Pull again!');
+          api.beep(win > 0 ? 990 : 220, 0.14, win > 0 ? 'sine' : 'sawtooth');
+        }
+      }, 75);
+    }
+    function reset() {
+      if (spinTimer) clearInterval(spinTimer);
+      credits = 1000; lastWin = 0; spinning = false;
+      reels = ['🍒', '🍋', '💎'];
+      api.setScore(credits);
+      api.record(credits);
+      render();
+      api.msg('1000 credits · 50 per spin · three diamonds pay 1,000, any pair pays 75.');
+    }
     reset();
   };
 

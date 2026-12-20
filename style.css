@@ -341,3 +341,83 @@ button { font: inherit; }
 .bq-opt:disabled { cursor: default; opacity: .85; }
 .bq-opt.correct { background: rgba(16,185,129,.2); border-color: rgba(52,211,153,.6); color: #a7f3d0; }
 .bq-opt.wrong { background: rgba(244,63,94,.18); border-color: rgba(251,113,133,.55); color: #fecdd3; }
+
+/* ---------- v4: connect4 / mastermind / lightsout / chimp / scramble / casino ---------- */
+/* connect four */
+.c4-grid { display: grid; grid-template-columns: repeat(7, 62px); gap: 7px; justify-content: center; margin: 12px auto; background: rgba(37,99,235,.18); border: 1px solid rgba(96,165,250,.35); padding: 12px; border-radius: 16px; width: fit-content; }
+.c4-cell { width: 62px; height: 62px; border-radius: 50%; background: rgba(255,255,255,.06); border: 1px solid var(--line); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.c4-cell:hover:not(:disabled) { border-color: rgba(167,139,250,.7); }
+.c4-disc { width: 48px; height: 48px; border-radius: 50%; background: rgba(0,0,0,.35); display: block; }
+.c4-disc.p1 { background: radial-gradient(circle at 35% 32%, #fca5a5, #dc2626 65%); box-shadow: 0 0 14px rgba(220,38,38,.45); }
+.c4-disc.p2 { background: radial-gradient(circle at 35% 32%, #fde68a, #d97706 65%); box-shadow: 0 0 14px rgba(217,119,6,.45); }
+@media (max-width: 560px) { .c4-grid { grid-template-columns: repeat(7, 44px); } .c4-cell { width: 44px; height: 44px; } .c4-disc { width: 34px; height: 34px; } }
+
+/* mastermind */
+.mm-board { display: grid; gap: 7px; justify-content: center; margin: 10px auto; }
+.mm-row { display: flex; gap: 8px; align-items: center; justify-content: center; }
+.mm-peg { width: 30px; height: 30px; border-radius: 50%; display: inline-block; border: 2px solid rgba(255,255,255,.25); }
+.mm-peg.small { width: 20px; height: 20px; }
+.mm-slot { width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,.05); border: 2px dashed rgba(255,255,255,.22); cursor: pointer; display: grid; place-items: center; padding: 0; }
+.mm-slot .mm-peg { border: none; }
+.mm-fb { display: inline-flex; gap: 4px; margin-left: 8px; min-width: 52px; }
+.mm-dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+.mm-dot.black { background: #a1a1aa; }
+.mm-dot.white { background: transparent; border: 2px solid #e4e4e7; width: 8px; height: 8px; }
+.mm-code { text-align: center; color: var(--muted); margin-top: 6px; }
+.mm-palette { display: flex; gap: 9px; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 14px; }
+.mm-pal { width: 40px; height: 40px; border-radius: 50%; border: 2px solid rgba(255,255,255,.3); cursor: pointer; padding: 0; }
+.mm-pal:hover { transform: scale(1.12); }
+
+/* lights out */
+.lo-grid { display: grid; grid-template-columns: repeat(5, 62px); gap: 8px; justify-content: center; margin: 14px auto; }
+.lo-cell { width: 62px; height: 62px; border-radius: 14px; cursor: pointer; background: rgba(255,255,255,.05); border: 1px solid var(--line); transition: background .15s ease, box-shadow .15s ease; padding: 0; }
+.lo-cell.on { background: radial-gradient(circle at 40% 35%, #fef3c7, #f59e0b 70%); box-shadow: 0 0 20px rgba(245,158,11,.5); border-color: #f59e0b; }
+@media (max-width: 480px) { .lo-grid { grid-template-columns: repeat(5, 52px); } .lo-cell { width: 52px; height: 52px; } }
+
+/* chimp test */
+.chimp-grid { display: grid; grid-template-columns: repeat(4, 84px); gap: 10px; justify-content: center; margin: 12px auto; }
+.chimp-tile { width: 84px; height: 84px; border-radius: 16px; font-size: 1.7rem; font-weight: 900; cursor: pointer; background: rgba(255,255,255,.06); border: 1px solid var(--line-strong); color: #fff; font-family: inherit; }
+.chimp-tile.empty { background: transparent; border-color: transparent; cursor: default; }
+.chimp-tile.done { background: rgba(16,185,129,.25); border-color: rgba(52,211,153,.55); color: #6ee7b7; cursor: default; }
+.chimp-tile.hidden-num { color: transparent; }
+@media (max-width: 480px) { .chimp-grid { grid-template-columns: repeat(4, 68px); } .chimp-tile { width: 68px; height: 68px; font-size: 1.4rem; } }
+
+/* word scramble */
+.scr-word { text-align: center; font-size: clamp(1.8rem, 8vw, 2.8rem); font-weight: 900; letter-spacing: .35em; color: #fff; margin: 14px 0 18px; }
+.scr-form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.scr-form input {
+  padding: 12px 16px; border-radius: 12px; background: rgba(255,255,255,.05); border: 1px solid var(--line-strong);
+  color: #fff; font-family: inherit; font-size: 1rem; min-width: 220px; text-transform: uppercase;
+}
+.scr-form input:focus { outline: none; border-color: rgba(167,139,250,.7); box-shadow: 0 0 0 3px rgba(139,92,246,.2); }
+.scr-meta { text-align: center; color: var(--muted); margin-top: 12px; font-weight: 700; font-size: .9rem; }
+
+/* blackjack */
+.bj-table { display: grid; gap: 14px; margin-top: 10px; }
+.bj-row { display: flex; flex-direction: column; gap: 7px; }
+.bj-label { color: var(--muted); font-weight: 800; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; }
+.bj-cards { display: flex; gap: 9px; flex-wrap: wrap; min-height: 78px; }
+.bj-card {
+  width: 58px; height: 80px; border-radius: 10px; background: #f8fafc; color: #111827;
+  display: grid; place-items: center; font-weight: 900; font-size: 1.05rem; border: 1px solid #cbd5e1;
+  box-shadow: 0 8px 18px rgba(0,0,0,.4);
+}
+.bj-card.red { color: #dc2626; }
+.bj-card.bj-back { background: linear-gradient(150deg, #7c3aed, #4c1d95); color: #fff; border-color: rgba(167,139,250,.5); }
+.bj-bank { color: #fcd34d; font-weight: 800; font-size: 1.05rem; }
+.bj-bank b { color: #fff; }
+.bj-controls { display: flex; gap: 10px; flex-wrap: wrap; }
+.bj-broke { color: #fda4af; font-weight: 700; }
+
+/* slots */
+.slot-machine { text-align: center; padding-top: 8px; }
+.slot-reels { display: flex; gap: 14px; justify-content: center; margin: 18px 0; }
+.slot-reel {
+  width: 104px; height: 104px; border-radius: 18px; display: grid; place-items: center; font-size: 3.2rem;
+  background: linear-gradient(170deg, rgba(255,255,255,.1), rgba(255,255,255,.03)); border: 1px solid var(--line-strong);
+  box-shadow: inset 0 0 24px rgba(0,0,0,.5);
+}
+.slot-credits { color: var(--muted); font-weight: 700; margin-bottom: 16px; }
+.slot-credits b { color: #fcd34d; }
+.slot-spin { font-size: 1.05rem; padding: 14px 30px; }
+@media (max-width: 480px) { .slot-reel { width: 82px; height: 82px; font-size: 2.5rem; } }

@@ -1,6 +1,6 @@
 # 🕹️ Neon Arcade — Playable Browser Games
 
-**Pick a cabinet. Beat your best.** Twenty-four fully playable games running entirely in your browser — no downloads, no accounts, no backend. Built in the same dark-premium style as [CodeKhazana](https://atharva2565-glitch.github.io/codekhazana/).
+**Pick a cabinet. Beat your best.** Thirty-six fully playable games running entirely in your browser — no downloads, no accounts, no backend. Built in the same dark-premium style as [CodeKhazana](https://atharva2565-glitch.github.io/codekhazana/).
 
 ![Neon Arcade lobby: dark premium theme with six game cards](docs/screenshot.png)
 
@@ -34,13 +34,25 @@
 | 🔨 Whack-a-Mole | Bop the moles for 30 seconds — streaks add bonus points. |
 | 🎨 Color Clash | The Stroop test: click the INK color, ignore the word. 30 seconds. |
 | 🧠 Brain Quiz | 10 rapid-fire maths/capital questions against a 10-second clock. |
+| 🦘 Doodle Jump | Bounce upward forever — steer to platforms, edges wrap around. |
+| 🐔 Crossy Road | Hop lanes of traffic (arrows/WASD/tap) — how far can you get? |
+| 💎 Gem Survivors | Auto-fire arena survival: waves, gems, level-up upgrades. |
+| 🏰 Tower Defense | Build/upgrade towers (50g) and stop the waves reaching your base. |
+| ☄️ Asteroid Dodge | Steer through rock rain, grab stars, survive the storm. |
+| 🔴 Connect Four | Drop discs against a depth-4 minimax AI. |
+| 🎨 Mastermind | Crack the 4-color code in 10 guesses (black = exact, white = close). |
+| 💡 Lights Out | Toggle lights and their neighbours — all dark in fewest moves. |
+| 🐵 Chimp Test | Click 1→2→3… from memory after the numbers hide. Beat level 12. |
+| 🔀 Word Scramble | Unscramble words against a 60-second total clock. |
+| 🃏 Blackjack | 1,000-chip bankroll vs the dealer. Blackjack pays 3:2. |
+| 🎰 Slot Machine | 50-chip spins, pair pays 75, three diamonds pay 1,000. |
 
 ## ✨ Features
 
 - **Best scores saved locally** — per-game records (fewest moves for Memory) in `localStorage`, shown on every lobby card and in the HUD. Nothing leaves your browser.
 - **WebAudio bleeps** — tiny synthesized sounds for hits, points and game over, with a mute toggle persisted across visits.
 - **Dark premium design** — near-black glass, violet→cyan gradient accent, floating glass top bar — fully responsive, touch controls included.
-- **A real hub** — 24 cabinets with live search and category filters (Classic, Puzzle, Arcade, Reflex, Versus AI, Word), NEW badges on fresh games, and per-game play counts on every card.
+- **A real hub** — 36 cabinets with live search and category filters (Classic, Puzzle, Arcade, Reflex, Versus AI, Word), NEW badges on fresh games, and per-game play counts on every card.
 - **Instant play** — one shared canvas/DOM engine, each game starts the moment you click its card. The Lobby button exits cleanly and Restart re-deals any cabinet (listeners are aborted, timers guarded).
 
 ## 🚀 Run locally
@@ -59,7 +71,7 @@ python -m http.server 8000
 ```
 index.html   # lobby hero + game stage shell
 style.css    # dark premium theme (glass, violet→cyan accent)
-script.js    # lobby (search/filters), stage plumbing, and all twenty-four games
+script.js    # lobby (search/filters), stage plumbing, and all thirty-six games
 ```
 
 ## Author
